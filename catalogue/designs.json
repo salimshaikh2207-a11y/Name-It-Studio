@@ -1,5 +1,47 @@
 [
   {
+    "id": "N123",
+    "name": "Family Photo House LED Acrylic Nameplate",
+    "category": "Nameplate",
+    "collection": "Nameplates",
+    "description": "A curved house-shaped acrylic frame brings together your family names, house number and a UV-printed photo. Warm white LEDs light up the raised lettering and bird motif.",
+    "images": [
+      {
+        "src": "https://the-art-factory-showroom.salimshaikh2207.chatgpt.site/products/family-photo-house-led/led-on.jpg",
+        "alt": "Family photo acrylic nameplate with LEDs on",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "src": "https://the-art-factory-showroom.salimshaikh2207.chatgpt.site/products/family-photo-house-led/led-off.jpg",
+        "alt": "Family photo acrylic nameplate with LEDs off",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "pricePerSqIn": 15,
+    "priceExtra": 0,
+    "productionNotes": "House-shaped acrylic · Raised lettering · UV-printed photo · Warm white LED",
+    "lighting": "With LED",
+    "lightingLocked": true,
+    "lightingOptions": [
+      "With LED"
+    ],
+    "isNew": true,
+    "productUrl": "/products/family-photo-house-led/",
+    "shape": "House",
+    "sizeOptions": [
+      "15x15"
+    ],
+    "standardWidth": 15,
+    "standardHeight": 15,
+    "standardPrice": 3375,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "product-photo"
+  },
+  {
     "id": "N122",
     "name": "Jai Mata Di Oval LED Nameplate",
     "category": "Nameplate",
