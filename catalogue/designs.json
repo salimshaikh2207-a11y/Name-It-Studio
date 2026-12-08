@@ -1,5 +1,48 @@
 [
   {
+    "id": "N124",
+    "name": "Cross & Dove White Glass LED Nameplate",
+    "category": "Glass",
+    "collection": "Devotional décor",
+    "description": "A gold cross, a dove carrying an olive branch and an open Bible frame your family’s names and flat number. Warm white LEDs trace the raised golden acrylic letters and motifs on round white glass.",
+    "images": [
+      {
+        "src": "/assets/product-galleries/n124/led-on.webp",
+        "width": 1254,
+        "height": 1254,
+        "alt": "Round white glass nameplate with warm LEDs outlining the gold cross, dove, open Bible and personalised lettering"
+      },
+      {
+        "src": "/assets/product-galleries/n124/led-off.webp",
+        "width": 1254,
+        "height": 1254,
+        "alt": "LED off in daylight, showing the gold rim and raised golden acrylic letters on white glass beside a wooden door"
+      }
+    ],
+    "pricePerSqIn": 15,
+    "priceExtra": 0,
+    "productionNotes": "Round white glass · Golden acrylic letters and rim · Christian cross, dove and open Bible · Warm white LED included",
+    "lighting": "With LED",
+    "lightingLocked": true,
+    "lightingOptions": [
+      "With LED"
+    ],
+    "isNew": true,
+    "productUrl": "/products/cross-dove-white-glass-led-nameplate/",
+    "shape": "Round",
+    "sizeOptions": [
+      "12x12"
+    ],
+    "standardWidth": 12,
+    "standardHeight": 12,
+    "standardPrice": 2160,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "illustrative-preview",
+    "minDimension": 1
+  },
+  {
     "id": "N70",
     "name": "Swarajya Fort Round Acrylic Nameplate",
     "category": "Acrylic",

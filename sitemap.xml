@@ -1055,4 +1055,10 @@
     <image:image><image:loc>https://nameitstudio.in/assets/product-galleries/n122/led-off.webp</image:loc></image:image>
   </url>
 <url><loc>https://nameitstudio.in/products/family-photo-house-led/</loc></url>
+  <url>
+    <loc>https://nameitstudio.in/products/cross-dove-white-glass-led-nameplate/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://nameitstudio.in/assets/product-galleries/n124/led-on.webp</image:loc></image:image>
+    <image:image><image:loc>https://nameitstudio.in/assets/product-galleries/n124/led-off.webp</image:loc></image:image>
+  </url>
 </urlset>
