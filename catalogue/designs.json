@@ -1,5 +1,50 @@
 [
   {
+    "id": "N70",
+    "name": "Swarajya Fort Round Acrylic Nameplate",
+    "category": "Acrylic",
+    "description": "A saffron flag flies above a black fort silhouette, with the Rajmudra above your family name. Personalise the gold lettering and house number on a round white acrylic plate with a gold rim. Choose warm white LED lighting or an unlit finish.",
+    "images": [
+      {
+        "src": "/assets/latest/n70.webp?v=2",
+        "width": 1200,
+        "height": 1200,
+        "alt": "Round Swarajya Fort nameplate with warm white LED lighting around the Marathi lettering, Rajmudra and fort"
+      },
+      {
+        "src": "/assets/product-galleries/n70/led-off.webp",
+        "width": 1200,
+        "height": 1200,
+        "alt": "Swarajya Fort nameplate with LED off, showing gold lettering, a saffron flag and the black fort on white acrylic"
+      }
+    ],
+    "collection": "Nameplates",
+    "pricePerSqIn": 15,
+    "productionNotes": "Round white acrylic · Gold rim and lettering · Rajmudra, saffron flag and fort · Optional warm white LED",
+    "lighting": "With LED",
+    "isNew": true,
+    "productUrl": "/products/swarajya-fort-acrylic-circle/",
+    "shape": "Round",
+    "pricePerSqInWithoutLED": 12,
+    "priceExtra": 0,
+    "lightingOptions": [
+      "With LED",
+      "Without LED"
+    ],
+    "sizeOptions": [
+      "12x12",
+      "10x10",
+      "15x15"
+    ],
+    "standardWidth": 12,
+    "standardHeight": 12,
+    "standardPrice": 2160,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "product-photo"
+  },
+  {
     "id": "N123",
     "name": "Family Photo House LED Acrylic Nameplate",
     "category": "Nameplate",
@@ -3040,26 +3085,6 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/navy-gold-split-acrylic-circle/",
-    "shape": "Round"
-  },
-  {
-    "id": "N70",
-    "name": "Swarajya Fort Acrylic Circle",
-    "category": "Acrylic",
-    "description": "Acrylic design with no LED. Personalise the name, house number and finished size. Final artwork and construction are confirmed before production.",
-    "images": [
-      {
-        "src": "/assets/latest/n70.webp",
-        "width": 1200,
-        "height": 1200
-      }
-    ],
-    "collection": "Nameplates",
-    "pricePerSqIn": 12,
-    "productionNotes": "Acrylic · Without LED",
-    "lighting": "Without LED",
-    "isNew": true,
-    "productUrl": "/products/swarajya-fort-acrylic-circle/",
     "shape": "Round"
   },
   {
