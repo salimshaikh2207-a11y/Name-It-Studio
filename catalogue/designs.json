@@ -1,5 +1,49 @@
 [
   {
+    "id": "N126",
+    "name": "Alphonso Cross White Glass Nameplate",
+    "category": "Glass",
+    "collection": "Devotional décor",
+    "description": "A gold cross rises above a little rooftop beside your family name in raised gold acrylic. A leafy branch, your flat number and a verse from John 14:27 complete the white glass plate.",
+    "images": [
+      {
+        "src": "/assets/product-galleries/n126/daylight.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "Daylight entrance preview of the Alphonso’s B-304 white glass nameplate with gold cross, raised acrylic letters and John 14:27 verse"
+      },
+      {
+        "src": "/assets/product-galleries/n126/led-preview.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "LED preview with a warm glow behind the gold cross, rooftop and raised family name on white glass"
+      }
+    ],
+    "pricePerSqIn": 15,
+    "priceExtra": 0,
+    "productionNotes": "White glass plate · Raised gold acrylic lettering · Cross and house motif · Optional warm white LED",
+    "lighting": "With LED",
+    "lightingLocked": false,
+    "lightingOptions": [
+      "With LED",
+      "Without LED"
+    ],
+    "isNew": true,
+    "productUrl": "/products/alphonso-cross-white-glass-nameplate/",
+    "shape": "Rectangle",
+    "sizeOptions": [
+      "15x9"
+    ],
+    "standardWidth": 15,
+    "standardHeight": 9,
+    "standardPrice": 2025,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "illustrative-preview",
+    "pricePerSqInWithoutLED": 12
+  },
+  {
     "id": "N125",
     "name": "Ya Ali Madad Black Glass LED Nameplate",
     "category": "Glass",
@@ -4107,3 +4151,4 @@
     "shape": "Round"
   }
 ]
+
