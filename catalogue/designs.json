@@ -1,5 +1,47 @@
 [
   {
+    "id": "N127",
+    "name": "Krishna Flute Acrylic LED Nameplate",
+    "category": "Acrylic",
+    "collection": "Devotional décor",
+    "description": "Krishna’s blue hands hold a golden flute above your family name and flat number. The artwork is digitally printed on acrylic, with raised 3D gold lettering and warm white LED lighting.",
+    "images": [
+      {
+        "src": "/assets/product-galleries/n127/led-on.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Warm LED light around the gold Mahana’s lettering and E-205 beneath Krishna’s flute at a teak doorway"
+      },
+      {
+        "src": "/assets/product-galleries/n127/led-off.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Daylight view with LEDs off, showing the blue hands, gold flute and raised gold letters on black acrylic"
+      }
+    ],
+    "pricePerSqIn": 18,
+    "priceExtra": 0,
+    "productionNotes": "Digitally printed acrylic · Raised 3D gold letters · Warm white LED included",
+    "lighting": "With LED",
+    "lightingLocked": true,
+    "lightingOptions": [
+      "With LED"
+    ],
+    "isNew": true,
+    "productUrl": "/products/krishna-flute-acrylic-led-nameplate/",
+    "shape": "Custom Shape",
+    "sizeOptions": [
+      "18x12"
+    ],
+    "standardWidth": 18,
+    "standardHeight": 12,
+    "standardPrice": 3888,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "illustrative-preview"
+  },
+  {
     "id": "N126",
     "name": "Alphonso Cross White Glass Nameplate",
     "category": "Glass",
