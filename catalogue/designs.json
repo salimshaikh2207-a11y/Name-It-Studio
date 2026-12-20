@@ -1,5 +1,43 @@
 [
   {
+    "id": "N128",
+    "name": "Marathi Arch Acrylic Nameplate",
+    "category": "Acrylic",
+    "collection": "Marathi nameplates",
+    "description": "Raised white Marathi lettering sits inside a scalloped arch on deep green acrylic. Twin flowers, a geometric motif and a balustrade frame your family name and flat number.",
+    "images": [
+      {
+        "src": "/assets/product-galleries/n128/entrance.webp",
+        "width": 1086,
+        "height": 1448,
+        "alt": "Green and white Marathi arch acrylic nameplate with G-903 beside a teak entrance door"
+      }
+    ],
+    "pricePerSqIn": 15,
+    "priceExtra": 0,
+    "productionNotes": "Acrylic plate · Raised white lettering · Optional LED",
+    "lighting": "With LED",
+    "lightingLocked": false,
+    "lightingOptions": [
+      "With LED",
+      "Without LED"
+    ],
+    "isNew": true,
+    "productUrl": "/products/marathi-arch-acrylic-nameplate/",
+    "shape": "Rectangle",
+    "sizeOptions": [
+      "8x12"
+    ],
+    "standardWidth": 8,
+    "standardHeight": 12,
+    "standardPrice": 1440,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "illustrative-preview",
+    "pricePerSqInWithoutLED": 12
+  },
+  {
     "id": "N127",
     "name": "Krishna Flute Acrylic LED Nameplate",
     "category": "Acrylic",
@@ -4193,4 +4231,3 @@
     "shape": "Round"
   }
 ]
-
