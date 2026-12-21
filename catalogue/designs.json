@@ -1,5 +1,89 @@
 [
   {
+    "id": "N129",
+    "name": "Gayatri Mantra U-Shaped Glass LED Nameplate",
+    "category": "Glass",
+    "collection": "Devotional décor",
+    "description": "The Gayatri Mantra sits in a gold oval above your family’s names on U-shaped white glass. White LEDs illuminate the gold lettering and flat number.",
+    "images": [
+      {
+        "src": "/assets/product-galleries/n129/led-on.webp",
+        "width": 756,
+        "height": 1024,
+        "alt": "Gayatri Mantra U-Shaped Glass LED Nameplate beside a teak door with the LEDs on"
+      },
+      {
+        "src": "/assets/product-galleries/n129/led-off.webp",
+        "width": 756,
+        "height": 1024,
+        "alt": "Gayatri Mantra U-Shaped Glass LED Nameplate beside a teak door with the LEDs off"
+      }
+    ],
+    "pricePerSqIn": 15,
+    "priceExtra": 0,
+    "productionNotes": "Glass · Raised gold lettering · White LED included",
+    "lighting": "With LED",
+    "lightingLocked": true,
+    "lightingOptions": [
+      "With LED"
+    ],
+    "isNew": true,
+    "productUrl": "/products/gayatri-mantra-u-shaped-glass-led-nameplate/",
+    "shape": "Custom Shape",
+    "sizeOptions": [
+      "8x12"
+    ],
+    "standardWidth": 8,
+    "standardHeight": 12,
+    "standardPrice": 1440,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "illustrative-preview"
+  },
+  {
+    "id": "N130",
+    "name": "Jai Shri Shyam Capsule Charcoal LED Nameplate",
+    "category": "Engraved Mandala",
+    "collection": "Devotional décor",
+    "description": "A gold Ganesh motif, bow and flute frame जय श्री श्याम on a textured charcoal capsule. Warm white LEDs highlight the devotional details and your flat number.",
+    "images": [
+      {
+        "src": "/assets/product-galleries/n130/led-on.webp",
+        "width": 756,
+        "height": 1024,
+        "alt": "Jai Shri Shyam Capsule Charcoal LED Nameplate beside a teak door with the LEDs on"
+      },
+      {
+        "src": "/assets/product-galleries/n130/led-off.webp",
+        "width": 756,
+        "height": 1024,
+        "alt": "Jai Shri Shyam Capsule Charcoal LED Nameplate beside a teak door with the LEDs off"
+      }
+    ],
+    "pricePerSqIn": 18,
+    "priceExtra": 0,
+    "productionNotes": "Charcoal · Raised gold lettering · Warm white LED included",
+    "lighting": "With LED",
+    "lightingLocked": true,
+    "lightingOptions": [
+      "With LED"
+    ],
+    "isNew": true,
+    "productUrl": "/products/jai-shri-shyam-capsule-charcoal-led-nameplate/",
+    "shape": "Custom Shape",
+    "sizeOptions": [
+      "8x12"
+    ],
+    "standardWidth": 8,
+    "standardHeight": 12,
+    "standardPrice": 1728,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "illustrative-preview"
+  },
+  {
     "id": "N128",
     "name": "Marathi Arch Acrylic Nameplate",
     "category": "Acrylic",
