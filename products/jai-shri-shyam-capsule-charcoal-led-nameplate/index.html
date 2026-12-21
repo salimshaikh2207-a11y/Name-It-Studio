@@ -89,4 +89,14 @@
 </main>
 
 <footer class="studio-footer" id="contact"><div class="showroom-wrap store-footer-grid"><div><h3>STORE INFORMATION</h3><a class="footer-brand" href="/">NAME IT STUDIO</a><p>Personalised acrylic, glass and charcoal nameplates. Your name. Your style. Crafted in Mumbai.</p><a href="/#real-work">See our original work →</a></div><div><h3>ORDER HELP</h3><a href="/how-to-order/">How to order</a><a href="/customize/">Customize your nameplate</a><a href="/how-to-order/">Payment &amp; delivery</a><a href="/returns/">Returns &amp; refunds</a><a href="/bulk-orders-resellers/">Bulk &amp; reseller enquiries</a></div><div><h3>SHOP DESIGNS</h3><a href="/catalogue/">All designs</a><a href="/catalogue/?new=1#designs">New arrivals</a><a href="/acrylic-nameplates/">Acrylic nameplates</a><a href="/glass-nameplates/">Glass nameplates</a><a href="/engraved-charcoal/">Charcoal &amp; engraved</a></div><div class="footer-contact"><h3>CONTACT US</h3><a href="mailto:info@nameitstudio.in">info@nameitstudio.in</a><a href="tel:+919082405720">Call +91 90824 05720</a><a href="https://wa.me/919082405720" target="_blank" rel="noopener noreferrer">WhatsApp to order </a><p>Mumbai, India</p></div></div><div class="showroom-wrap store-copyright">© 2026 Name It Studio · Made to order · Design approval before production</div></footer>
-</body></html>
+<script>
+const views = document.querySelectorAll('[data-product-view]');
+const viewButtons = document.querySelectorAll('[data-product-view-index]');
+for (const button of viewButtons) {
+  button.addEventListener('click', () => {
+    const selected = Number(button.dataset.productViewIndex);
+    views.forEach((view, index) => { view.hidden = index !== selected; });
+    viewButtons.forEach((item, index) => item.setAttribute('aria-pressed', String(index === selected)));
+  });
+}
+</script></body></html>
