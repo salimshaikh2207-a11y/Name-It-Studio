@@ -1963,15 +1963,15 @@
     "description": "Round glass nameplate with a wood-look vinyl coating, golden acrylic letters and LED lighting. Features a devotional motif and personalised names and house number.",
     "images": [
       {
-        "src": "/assets/new-arrivals/woodgrain-glass-led-on.jpg",
-        "width": 2000,
-        "height": 2000,
+        "src": "/assets/new-arrivals/woodgrain-glass-led-on.jpg?v=1006",
+        "width": 1254,
+        "height": 1254,
         "alt": "Swami Samarth Woodgrain Glass Round LED — LED on"
       },
       {
-        "src": "/assets/new-arrivals/woodgrain-glass-led-off.webp",
-        "width": 1200,
-        "height": 1200,
+        "src": "/assets/new-arrivals/woodgrain-glass-led-off.webp?v=1006",
+        "width": 1254,
+        "height": 1254,
         "alt": "Swami Samarth Woodgrain Glass Round LED — LED off"
       }
     ],
