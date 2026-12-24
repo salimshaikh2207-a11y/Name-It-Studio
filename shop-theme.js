@@ -100,3 +100,84 @@ function setupVisitorLeadForm(){
  });
 }
 setupNavigation();setupSocialLinks();setupCallOption();setupVisitorLeadForm();window.addEventListener('hashchange',linked);linked()})();
+
+/* Use one treatment for each product photo across cards, previews and galleries. */
+(() => {
+  const selector = [
+    '.current-card-image img', '.design-picture img', '.storefront-card-image img',
+    '.product-main-image img', '.related-product-card img', '.style-card img',
+    '.work-strip img', '.reference-grid img', '.bestseller-image img',
+    '.meaning-card img', '.project-photo img', '.featured-photo img',
+    '#design-image', '#project-reference-image', 'img.view-thumbnail'
+  ].join(',');
+  const treatments = new Map();
+  const sample = document.createElement('canvas');
+  sample.width = sample.height = 32;
+  const context = sample.getContext('2d', { willReadFrequently: true });
+
+  function measure(photo) {
+    const neutral = { tone: 'contrast(1.02)', matte: '#f5f1eb' };
+    if (!context || !photo.currentSrc.startsWith(location.origin + '/')) return neutral;
+    context.fillStyle = '#f5f1eb';
+    context.fillRect(0, 0, 32, 32);
+    context.drawImage(photo, 0, 0, 32, 32);
+    const pixels = context.getImageData(0, 0, 32, 32).data;
+    const light = [];
+    const edge = [0, 0, 0];
+    let count = 0;
+    for (let i = 0; i < pixels.length; i += 4) {
+      const x = (i / 4) % 32;
+      const y = Math.floor(i / 128);
+      light.push(0.213 * pixels[i] + 0.715 * pixels[i + 1] + 0.072 * pixels[i + 2]);
+      if (x === 0 || x === 31 || y === 0 || y === 31) {
+        for (let c = 0; c < 3; c++) edge[c] += pixels[i + c];
+        count++;
+      }
+    }
+    light.sort((a, b) => a - b);
+    // Limit corrections on high-contrast LED views and bright white glass.
+    const range = light[1003] - light[20];
+    const contrast = 1 + Math.min(0.065, Math.max(0.01, (215 - range) / 1200));
+    const lift = Math.max(0, (120 - light[512]) / 1500);
+    const headroom = Math.max(0, (248 - light[1003]) / 255);
+    const brightness = 1 + Math.min(lift, headroom, 0.055);
+    const matte = edge.map((sum, i) => Math.round(sum / count * 0.15 + [247,245,241][i] * 0.85));
+    return {
+      tone: 'brightness(' + brightness.toFixed(3) + ') contrast(' + contrast.toFixed(3) + ')',
+      matte: 'rgb(' + matte.join(',') + ')'
+    };
+  }
+
+  function finish(photo) {
+    if (!photo.naturalWidth || !photo.currentSrc || !photo.matches(selector)) return;
+    photo.classList.add('studio-photo');
+    const key = photo.currentSrc;
+    if (!treatments.has(key)) {
+      try {
+        treatments.set(key, measure(photo));
+      } catch {
+        // Keep the CSS fallback if the browser restricts pixel access.
+        return;
+      }
+    }
+    const { tone, matte } = treatments.get(key);
+    photo.style.setProperty('--photo-tone', tone);
+    photo.style.setProperty('--photo-matte', matte);
+  }
+
+  document.addEventListener('load', event => {
+    if (event.target instanceof HTMLImageElement) finish(event.target);
+  }, true);
+  document.querySelectorAll(selector).forEach(finish);
+
+  const views = document.querySelectorAll('[data-product-view]');
+  document.querySelectorAll('.product-gallery button[data-product-view-index]').forEach(button => {
+    const source = views[Number(button.dataset.productViewIndex)]?.querySelector('img');
+    if (!source || button.querySelector('img')) return;
+    const thumb = new Image(56, 56);
+    thumb.alt = '';
+    thumb.className = 'view-thumbnail';
+    thumb.src = source.src;
+    button.prepend(thumb);
+  });
+})();

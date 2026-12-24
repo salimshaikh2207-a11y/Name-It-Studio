@@ -27,7 +27,7 @@
 .design-card{border-radius:16px;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
 .design-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(29,36,48,.08);border-color:#c9d2dc}
 .design-picture{position:relative;aspect-ratio:1/1;overflow:hidden;background:#f5f3ee}
-.design-picture img{height:100%!important;object-fit:cover!important;transition:transform .28s ease}
+.design-picture img{height:100%!important;object-fit:contain!important;transition:transform .28s ease}
 .design-card:hover .design-picture img{transform:scale(1.025)}
 .design-view-pill{position:absolute;right:12px;bottom:12px;background:rgba(23,36,51,.88);color:#fff;padding:7px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.02em}
 .design-card-body{padding:17px!important}
