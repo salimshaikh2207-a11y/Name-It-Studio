@@ -1,5 +1,47 @@
 [
   {
+    "id": "N131",
+    "name": "Ganesha Floral Arch Charcoal LED Nameplate",
+    "category": "Engraved Mandala",
+    "collection": "Devotional décor",
+    "description": "A gold Ganpati sits beneath a scalloped arch on a pearl-white textured charcoal plate. Warm white LEDs trace the floral corners, raised Marathi lettering and flat number.",
+    "images": [
+      {
+        "src": "/assets/product-galleries/n131/led-on.webp",
+        "width": 971,
+        "height": 1619,
+        "alt": "Ganesha Floral Arch Charcoal LED Nameplate beside a teak door with the LEDs on"
+      },
+      {
+        "src": "/assets/product-galleries/n131/led-off.webp",
+        "width": 971,
+        "height": 1620,
+        "alt": "Ganesha Floral Arch Charcoal LED Nameplate beside a teak door with the LEDs off"
+      }
+    ],
+    "pricePerSqIn": 18,
+    "priceExtra": 0,
+    "productionNotes": "Charcoal · Raised gold lettering · Warm white LED included",
+    "lighting": "With LED",
+    "lightingLocked": true,
+    "lightingOptions": [
+      "With LED"
+    ],
+    "isNew": true,
+    "productUrl": "/products/ganesha-floral-arch-charcoal-led-nameplate/",
+    "shape": "Rectangle",
+    "sizeOptions": [
+      "9x15"
+    ],
+    "standardWidth": 9,
+    "standardHeight": 15,
+    "standardPrice": 2430,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "illustrative-preview"
+  },
+  {
     "id": "N129",
     "name": "Gayatri Mantra U-Shaped Glass LED Nameplate",
     "category": "Glass",
