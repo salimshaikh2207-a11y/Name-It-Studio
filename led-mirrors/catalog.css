@@ -1,0 +1,29 @@
+.nis-luxe .shop-header {display:flex;flex-wrap:wrap;align-items:center;padding:14px 5%;justify-content:space-between}
+.nis-luxe .shop-header nav {display:flex;width:auto;border:0;gap:10px 24px;flex-wrap:wrap}
+.mirror-photo {width:100%;display:block;aspect-ratio:1;object-fit:contain;background:#f7f5f0;border-radius:12px}
+.mirror-hero .mirror-photo {aspect-ratio:auto}
+.selection {padding:30px 0 60px}
+.selection h2 {font-size:clamp(30px,4vw,46px);margin:10px 0 24px}
+.design-grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:26px}
+.design-grid a {display:block;color:#263629;line-height:1.6;text-decoration:none}
+.design-grid h3 {font-size:26px;margin:6px 0}
+.design-grid .eyebrow,.product-copy h2 {margin-top:22px}
+.design-grid span {display:block;color:#286246;text-decoration:underline;margin-top:10px}
+.mirror-gallery,.product-copy,.mirror-hero>* {min-width:0}
+#caption {text-align:center;font-size:14px;margin:12px 0}
+.mirror-thumbs {display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.mirror-thumbs a {padding:3px;border:2px solid transparent;border-radius:9px}
+.mirror-thumbs a[aria-current=true] {border-color:#31513e}
+.mirror-thumbs img {display:block;width:100%;aspect-ratio:1;object-fit:contain}
+.mirror-options label {display:block;margin:12px 0;font-size:15px}
+.mirror-options select {background:white;color:#263629;border:1px solid #999;padding:12px;margin-left:8px;font-size:16px;max-width:80%}
+.mirror-options input {accent-color:#31513e}
+.product-copy .quote-button {color:white;border-radius:6px;margin-top:8px}
+@media(max-width:760px){
+.nis-luxe .shop-header {justify-content:center;position:static}
+.nis-luxe .shop-header nav {gap:4px 12px;justify-content:center}
+.nis-luxe .shop-header nav a {font-size:10px}
+.mirror-cta a {white-space:normal}
+.mirror-hero h1,.product-copy h1 {font-size:34px;overflow-wrap:anywhere}
+.mirror-hero-actions .button {white-space:normal}
+}

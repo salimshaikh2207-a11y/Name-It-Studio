@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "aurelia-glow-backlit-mirror",
+    "name": "Aurelia Glow Backlit Mirror",
+    "shape": "Organic",
+    "lighting": "Backlit LED",
+    "description": "A free-form mirror with a soft halo of light for a bathroom, bedroom or dressing area.",
+    "sizes": [
+      "18 × 24 inches",
+      "24 × 36 inches"
+    ],
+    "custom": true,
+    "options": [
+      "Defogger"
+    ],
+    "specs": [
+      "5 mm copper-free silver-backed mirror glass",
+      "Integrated LED strip with fixed brightness",
+      "CP bevelled edge",
+      "3-pin plug-in connection",
+      "Confirm packaging, warranty and delivery availability with your quotation."
+    ],
+    "images": [
+      [
+        "0.webp",
+        "Illuminated mirror above a vanity"
+      ],
+      [
+        "1.webp",
+        "Bedroom view"
+      ],
+      [
+        "2.webp",
+        "Bathroom view"
+      ],
+      [
+        "3.webp",
+        "Size guide for the 18 × 24 inch model"
+      ]
+    ]
+  }
+]
