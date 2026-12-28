@@ -192,38 +192,6 @@
     "sourceId": "p1-12"
   },
   {
-    "slug": "cabinet-rgb-light-mirror-led-illuminated-bathroom-storage",
-    "name": "Cabinet RGB Light Mirror – LED Illuminated Bathroom Storage",
-    "shape": "Cabinet",
-    "lighting": "LED mirror",
-    "description": "Modern Cabinet RGB Light Mirror featuring customizable 3-color LED lights and spacious bathroom storage.",
-    "sizes": [
-      "W18 in × H24 in"
-    ],
-    "custom": false,
-    "options": [],
-    "specs": [
-      "Design features requested: RGB / 3-Color, Storage.",
-      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
-      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
-    ],
-    "images": [
-      [
-        "main.jpg",
-        "Cabinet RGB Light Mirror – LED Illuminated Bathroom Storage — supplied design reference"
-      ]
-    ],
-    "reference": true,
-    "price": "Indicative ₹6,300",
-    "referencePrice": 6300,
-    "pricingType": "fixed",
-    "features": [
-      "RGB / 3-Color",
-      "Storage"
-    ],
-    "sourceId": "p1-13"
-  },
-  {
     "slug": "chevron-strip-touch-sensor-led-bathroom-mirror",
     "name": "Chevron Strip Touch Sensor LED Bathroom Mirror",
     "shape": "Rectangle",
@@ -283,38 +251,6 @@
       "Defogger / anti-fog"
     ],
     "sourceId": "p6-03"
-  },
-  {
-    "slug": "luxedge-wall-mounted-gold-led-magnifying-mirror-with-adjustable-arm",
-    "name": "LuxEdge Wall-Mounted Gold LED Magnifying Mirror with Adjustable Arm",
-    "shape": "Round",
-    "lighting": "LED mirror",
-    "description": "Wall-mounted LED magnifying mirror in gold finish with flexible arm, dual magnification, and bright LED ring light.",
-    "sizes": [
-      "Size to be confirmed"
-    ],
-    "custom": false,
-    "options": [],
-    "specs": [
-      "Design features requested: Warm Light, Magnifying.",
-      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
-      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
-    ],
-    "images": [
-      [
-        "main.jpg",
-        "LuxEdge Wall-Mounted Gold LED Magnifying Mirror with Adjustable Arm — supplied design reference"
-      ]
-    ],
-    "reference": true,
-    "price": "Indicative ₹15,213.15",
-    "referencePrice": 15213.15,
-    "pricingType": "fixed",
-    "features": [
-      "Warm Light",
-      "Magnifying"
-    ],
-    "sourceId": "p6-04"
   },
   {
     "slug": "rectangular-led-mirror-with-soft-gold-backlighting",
