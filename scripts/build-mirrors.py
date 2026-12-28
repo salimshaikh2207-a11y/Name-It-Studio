@@ -26,9 +26,9 @@ for p in items:
         raise ValueError(slug)
     photos = []
     for file, alt in p['images']:
-        if not re.fullmatch(r'[a-zA-Z0-9_-]+\.(webp|jpe?g|png)',file) or not alt.strip() or not (path.parent/file).stat().st_size:
+        if not re.fullmatch(r'(?:\.\./reference-images/)?[a-zA-Z0-9_-]+\.(webp|jpe?g|png)',file) or not alt.strip() or not ((folder / 'reference-images' / file.rsplit('/',1)[-1]) if file.startswith('../reference-images/') else (path.parent/file)).stat().st_size:
             raise ValueError(file)
-        photos.append((url+file,e(alt)))
+        photos.append(('/led-mirrors/reference-images/'+file.rsplit('/',1)[-1] if file.startswith('../reference-images/') else url+file,e(alt)))
     cover, alt = photos[0]
     if not cards:
         hero, label = photos[min(1,len(photos)-1)]
@@ -36,10 +36,12 @@ for p in items:
         share = base+cover
     tags = e(p['shape']+' · '+p['lighting'])
     price = e(p.get('price') or 'Request a quotation')
+    ref_note = '<p class="reference-label">Shared style reference · Exact design subject to approval</p>' if p.get('reference') else ''
+    quote_note = 'Indicative price only. Confirm final price, dimensions and features before ordering. ' if p.get('referencePrice') else ''
     sizes = p['sizes'] + (['Custom size'] if p['custom'] else [])
     summary = e(' / '.join(sizes))
-    cards.append(f"""<article><a href="{url}"><img class="mirror-photo" loading="lazy" src="{cover}" alt="{alt}">
-    <p class="eyebrow">{tags}</p><h3>{name}</h3><p>{summary}</p><strong>{price}</strong>
+    cards.append(f"""<article data-shape="{e(p['shape'])}" data-search="{e(p['name']+' '+p['shape']+' '+' '.join(p.get('features',[])))}"><a href="{url}"><img class="mirror-photo" loading="lazy" src="{cover}" alt="{alt}">
+    {ref_note}<p class="eyebrow">{tags}</p><h3>{name}</h3><p>{summary}</p><strong>{price}</strong>
     <span>View design →</span></a></article>""")
     metadata = f"""<title>{name} | Name It Studio</title>
     <meta name="description" content="{desc} Supply only. Installation not provided.">
@@ -54,9 +56,9 @@ for p in items:
     enquiry = quote(f"Hello Name It Studio, please quote for {p['name']}.\n{base}{url}",safe='')
     details = f"""<div class="mirror-gallery">
     <a id="full" href="{cover}"><img class="mirror-photo" src="{cover}" alt="{alt}"></a>
-    <p id="caption" aria-live="polite">{alt}</p><div class="mirror-thumbs">{thumbs}</div></div>
+    <p id="caption" aria-live="polite">{alt}</p>{ref_note}<div class="mirror-thumbs">{thumbs}</div></div>
     <div class="product-copy"><p class="eyebrow">{tags}</p><h1>{name}</h1><p class="lead">{desc}</p>
-    <div class="product-price"><strong>{price}</strong>Supply only · Installation not provided</div>
+    <div class="product-price"><strong>{price}</strong>{quote_note}Supply only · Installation not provided</div>
     <div class="mirror-options"><label>Size <select>{choices}</select></label>{options}</div>
     <a class="quote-button" href="https://wa.me/919082405720?text={enquiry}" target="_blank" rel="noopener noreferrer">Request a quote on WhatsApp →</a>
     <h2>Product details</h2><ul>{specs}</ul>"""
@@ -68,5 +70,6 @@ pages[folder/'index.html'] = listing.substitute(cards='\n'.join(cards),hero=hero
 ET.fromstring(sitemap)
 pages[root/'sitemap.xml'] = sitemap
 for dest, html in pages.items():
+    dest.parent.mkdir(parents=True,exist_ok=True)
     dest.write_text(html,encoding='utf8')
 print(f'Built {len(cards)} mirrors')

@@ -27,3 +27,12 @@
 .mirror-hero h1,.product-copy h1 {font-size:34px;overflow-wrap:anywhere}
 .mirror-hero-actions .button {white-space:normal}
 }
+
+.catalog-controls {display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px;align-items:end}
+.catalog-controls label {display:grid;gap:6px;font-weight:600;min-width:min(100%,230px);flex:1}
+.catalog-controls input,.catalog-controls select {width:100%;border:1px solid #aba99d;border-radius:5px;padding:11px;color:#263629;background:white;font-size:16px}
+#mirror-count {flex:1 1 100%;font-size:14px;color:#526358}
+.design-grid article[hidden] {display:none!important}
+.reference-label {font-size:11px;color:#665638;background:#f5f0e5;padding:7px 9px;margin-top:6px;border-radius:4px}
+.design-grid h3 {font-size:clamp(18px,2vw,23px);line-height:1.35;overflow-wrap:anywhere}
+.product-copy h1 {font-size:clamp(30px,3.4vw,46px);overflow-wrap:anywhere}

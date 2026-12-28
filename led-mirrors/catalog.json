@@ -38,5 +38,1834 @@
         "Size guide for the 18 × 24 inch model"
       ]
     ]
+  },
+  {
+    "slug": "amber-halo-round-touch-led-mirror-for-bathroom-vanity",
+    "name": "Amber Halo Round Touch LED Mirror for Bathroom & Vanity",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Round LED mirror with amber halo lighting, anti-fog tech, and touch control. Designed for style-conscious bathrooms and vanity setups.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Defogger / anti-fog, Warm Light.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,000 / sq ft",
+    "referencePrice": 1000,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Defogger / anti-fog",
+      "Warm Light"
+    ],
+    "sourceId": "p1-01"
+  },
+  {
+    "slug": "anti-fog-led-wash-basin-mirror-with-defogger-premium-illuminated-bathroom-mirror",
+    "name": "Anti-Fog LED Wash Basin Mirror with Defogger – Premium Illuminated Bathroom Mirror",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Premium defogger wash basin mirror with LED lighting and anti-fog technology. Enjoy crystal-clear reflections and perfect illumination in any bathroom.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Defogger / anti-fog, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Defogger / anti-fog",
+      "Backlit"
+    ],
+    "sourceId": "p1-02"
+  },
+  {
+    "slug": "apple-shape-led-bathroom-mirror-with-backlit-glow",
+    "name": "Apple Shape LED Bathroom Mirror with Backlit Glow",
+    "shape": "Designer",
+    "lighting": "LED mirror",
+    "description": "Add a playful twist to your interiors with this Apple Shape LED Bathroom Mirror. Features backlit glow, durable glass, and stylish design.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_17635761259608444816.jpg",
+        "Designer LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p1-03"
+  },
+  {
+    "slug": "aranaut-863-led-wall-mirror-with-sensor",
+    "name": "Aranaut 863 LED Wall Mirror with Sensor",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Aranaut 863 LED wall mirror (18×24 inch) with touch sensor and integrated LED light. Sleek rectangular design for modern bathrooms and dressing areas.",
+    "sizes": [
+      "18×24 in"
+    ],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor"
+    ],
+    "sourceId": "p1-04"
+  },
+  {
+    "slug": "auraglow-round-led-ambient-mirror-warm-light-series",
+    "name": "AuraGlow Round LED Ambient Mirror – Warm Light Series",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Warm ambient LED mirror in a round, frameless design. Ideal for luxury bathrooms, spas, and hospitality interiors.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Warm Light, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,000 / sq ft",
+    "referencePrice": 1000,
+    "pricingType": "sqft",
+    "features": [
+      "Warm Light",
+      "Backlit"
+    ],
+    "sourceId": "p1-05"
+  },
+  {
+    "slug": "auraglow-round-led-mirror-with-warm-dual-ring-light",
+    "name": "AuraGlow Round LED Mirror with Warm Dual Ring Light",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Modern round LED mirror with dual-ring warm lighting, touch sensor, and anti-fog technology. Perfect for elegant bathrooms and vanity spaces.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Warm Light, Touch Sensor, Defogger / anti-fog.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,000 / sq ft",
+    "referencePrice": 1000,
+    "pricingType": "sqft",
+    "features": [
+      "Warm Light",
+      "Touch Sensor",
+      "Defogger / anti-fog"
+    ],
+    "sourceId": "p1-06"
+  },
+  {
+    "slug": "backlit-bathroom-wash-basin-led-mirror",
+    "name": "Backlit Bathroom Wash Basin LED Mirror",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Elegant Backlit LED Wash Basin Mirror with soft ambient glow. Customizable sizes, ideal for homes, salons, and hotels.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p1-07"
+  },
+  {
+    "slug": "backlit-circular-luxury-defogging-multi-function-led-bathroom-mirror",
+    "name": "Backlit Circular Luxury Defogging Multi-Function LED Bathroom Mirror",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Circular luxury LED lighted mirror providing even natural-tone illumination with multi-function defogging for steamy bathrooms.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Defogger / anti-fog, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Defogger / anti-fog",
+      "Backlit"
+    ],
+    "sourceId": "p1-08"
+  },
+  {
+    "slug": "backlit-defogger-wash-basin-led-mirror",
+    "name": "Backlit Defogger Wash Basin LED Mirror",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Stylish frameless rounded-rectangle backlit LED bathroom mirror with defogger, perfect for fog-free grooming at wash basins.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Defogger / anti-fog, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Defogger / anti-fog",
+      "Backlit"
+    ],
+    "sourceId": "p1-09"
+  },
+  {
+    "slug": "belgium-style-led-mirror-with-frosted-lighting",
+    "name": "Belgium Style LED Mirror with Frosted Lighting",
+    "shape": "Designer",
+    "lighting": "LED mirror",
+    "description": "Belgium-style LED mirror with frosted lighting and touch sensor. A blend of timeless elegance and modern convenience.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Frosted Edge.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_17635761259608444816.jpg",
+        "Designer LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Frosted Edge"
+    ],
+    "sourceId": "p1-10"
+  },
+  {
+    "slug": "blow-a-kiss-2-designer-led-mirror-artistic-backlit-wall-mirror",
+    "name": "Blow-a-Kiss 2 Designer LED Mirror – Artistic Backlit Wall Mirror",
+    "shape": "Designer",
+    "lighting": "LED mirror",
+    "description": "Designer LED mirror with etched silhouette art and soft backlit glow. Adds character and warmth to vanity and bedroom walls.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit, Etched Art.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_17635761259608444816.jpg",
+        "Designer LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit",
+      "Etched Art"
+    ],
+    "sourceId": "p1-11"
+  },
+  {
+    "slug": "bluetooth-music-wall-mirror-smarttouch-intelligence-display",
+    "name": "Bluetooth Music Wall Mirror – SmartTouch Intelligence Display",
+    "shape": "Smart & Clock",
+    "lighting": "LED mirror",
+    "description": "Smart LED mirror featuring LED backlighting, digital time & temperature display, Bluetooth audio, and fog-free clarity.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Clock, Defogger / anti-fog, Bluetooth, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_9987229738700906913.jpg",
+        "Smart & Clock LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,000 / sq ft",
+    "referencePrice": 1000,
+    "pricingType": "sqft",
+    "features": [
+      "Clock",
+      "Defogger / anti-fog",
+      "Bluetooth",
+      "Backlit"
+    ],
+    "sourceId": "p1-12"
+  },
+  {
+    "slug": "cabinet-rgb-light-mirror-led-illuminated-bathroom-storage",
+    "name": "Cabinet RGB Light Mirror – LED Illuminated Bathroom Storage",
+    "shape": "Cabinet",
+    "lighting": "LED mirror",
+    "description": "Modern Cabinet RGB Light Mirror featuring customizable 3-color LED lights and spacious bathroom storage.",
+    "sizes": [
+      "W18 in × H24 in"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: RGB / 3-Color, Storage.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_8003392171846984539.jpg",
+        "Cabinet LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹6,300",
+    "referencePrice": 6300,
+    "pricingType": "fixed",
+    "features": [
+      "RGB / 3-Color",
+      "Storage"
+    ],
+    "sourceId": "p1-13"
+  },
+  {
+    "slug": "cara-slimline-light-mirror-sleek-vertical-led-mirror",
+    "name": "Cara Slimline Light Mirror – Sleek Vertical LED Mirror",
+    "shape": "Full-Length",
+    "lighting": "LED mirror",
+    "description": "Slim vertical LED mirror with 3-colour side glow, frameless design, and space-saving elegance for compact bathrooms and suites.",
+    "sizes": [
+      "W18 in × H24 in"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: RGB / 3-Color, Frameless.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_16035298157490798175.jpg",
+        "Full-Length LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹3,900",
+    "referencePrice": 3900,
+    "pricingType": "fixed",
+    "features": [
+      "RGB / 3-Color",
+      "Frameless"
+    ],
+    "sourceId": "p1-14"
+  },
+  {
+    "slug": "chevron-strip-touch-sensor-led-bathroom-mirror",
+    "name": "Chevron Strip Touch Sensor LED Bathroom Mirror",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Modern LED bathroom mirror with stylish chevron strip lighting and touch sensor. Custom sizes available for wash basins and salons.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Backlit"
+    ],
+    "sourceId": "p1-15"
+  },
+  {
+    "slug": "circular-led-bathroom-mirror-modern-backlit-mirror-with-touch-sensor",
+    "name": "Circular LED Bathroom Mirror – Modern Backlit Mirror with Touch Sensor",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Circular LED bathroom mirror featuring modern backlit LED lighting and an integrated touch sensor for easy daily control.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Backlit"
+    ],
+    "sourceId": "p1-16"
+  },
+  {
+    "slug": "lumatouch-dual-control-led-mirror-sleek-rectangular-bathroom-mirror",
+    "name": "LumaTouch Dual Control LED Mirror – Sleek Rectangular Bathroom Mirror",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Modern rectangular LED mirror with dual touch controls, defogger, and soft white lighting for luxury bathrooms and vanity setups.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Defogger / anti-fog.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,000 / sq ft",
+    "referencePrice": 1000,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Defogger / anti-fog"
+    ],
+    "sourceId": "p6-01"
+  },
+  {
+    "slug": "lumiedge-modern-led-backlit-bathroom-mirror-ultra-bright-series",
+    "name": "LumiEdge Modern LED Backlit Bathroom Mirror – Ultra-Bright Series",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Modern backlit bathroom mirror with ultra-bright LED edge lighting and frameless design for contemporary bathrooms and salons.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,000 / sq ft",
+    "referencePrice": 1000,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p6-02"
+  },
+  {
+    "slug": "lumolite-oval-led-mirror-with-warm-backlight-touch-sensor",
+    "name": "LumoLite Oval LED Mirror with Warm Backlight & Touch Sensor",
+    "shape": "Oval",
+    "lighting": "LED mirror",
+    "description": "Premium oval LED mirror with warm backlight, anti-fog function, and touch sensor for luxury bathrooms and designer interiors.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Warm Light, Touch Sensor, Defogger / anti-fog.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_13512387299690517473.jpg",
+        "Oval LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,000 / sq ft",
+    "referencePrice": 1000,
+    "pricingType": "sqft",
+    "features": [
+      "Warm Light",
+      "Touch Sensor",
+      "Defogger / anti-fog"
+    ],
+    "sourceId": "p6-03"
+  },
+  {
+    "slug": "luxedge-wall-mounted-gold-led-magnifying-mirror-with-adjustable-arm",
+    "name": "LuxEdge Wall-Mounted Gold LED Magnifying Mirror with Adjustable Arm",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Wall-mounted LED magnifying mirror in gold finish with flexible arm, dual magnification, and bright LED ring light.",
+    "sizes": [
+      "Size to be confirmed"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Warm Light, Magnifying.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_13512387299690517473.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹15,213.15",
+    "referencePrice": 15213.15,
+    "pricingType": "fixed",
+    "features": [
+      "Warm Light",
+      "Magnifying"
+    ],
+    "sourceId": "p6-04"
+  },
+  {
+    "slug": "luxeglow-ultra-wide-led-bathroom-mirror-with-touch-sensor",
+    "name": "LuxeGlow Ultra-Wide LED Bathroom Mirror with Touch Sensor",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Sleek, ultra-wide LED bathroom mirror with edge-lit design, anti-fog function, and touch control for dual vanity setups.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Defogger / anti-fog.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,000 / sq ft",
+    "referencePrice": 1000,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Defogger / anti-fog"
+    ],
+    "sourceId": "p6-05"
+  },
+  {
+    "slug": "luxury-backlit-mirror-with-frosted-frame-and-touch-sensor",
+    "name": "Luxury Backlit Mirror with Frosted Frame and Touch Sensor",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Sleek luxury LED mirror with frosted-edge backlighting and touch sensor controls for bathrooms, salons, or designer interiors.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Frosted Edge.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,000 / sq ft",
+    "referencePrice": 1000,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Frosted Edge"
+    ],
+    "sourceId": "p6-06"
+  },
+  {
+    "slug": "luxury-oval-led-mirror-with-touch-sensor-frosted-edge-design",
+    "name": "Luxury Oval LED Mirror with Touch Sensor – Frosted Edge Design",
+    "shape": "Oval",
+    "lighting": "LED mirror",
+    "description": "Elegant oval LED mirror with frosted edge and touch sensor for modern bathrooms and vanity spaces.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Frosted Edge.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_13512387299690517473.jpg",
+        "Oval LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Frosted Edge"
+    ],
+    "sourceId": "p6-07"
+  },
+  {
+    "slug": "luxury-suite-led-mirror-with-anti-fog-backlight",
+    "name": "Luxury Suite LED Mirror with Anti-Fog & Backlight",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Luxury suite LED mirror with 3-colour anti-fog, sophisticated backlight, dimmable touch control.",
+    "sizes": [
+      "W36 in × H24 in"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Defogger / anti-fog, Touch Sensor, RGB / 3-Color.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹6,100",
+    "referencePrice": 6100,
+    "pricingType": "fixed",
+    "features": [
+      "Defogger / anti-fog",
+      "Touch Sensor",
+      "RGB / 3-Color"
+    ],
+    "sourceId": "p6-08"
+  },
+  {
+    "slug": "modern-designed-led-oval-bathroom-mirror-touch-sensor-anti-fog",
+    "name": "Modern Designed LED Oval Bathroom Mirror – Touch Sensor & Anti-Fog",
+    "shape": "Oval",
+    "lighting": "LED mirror",
+    "description": "Sleek oval illuminated mirror with integrated LED lighting, touch sensor controls, and anti-fog clarity.",
+    "sizes": [
+      "Size to be confirmed"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Defogger / anti-fog.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_13512387299690517473.jpg",
+        "Oval LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹4,500",
+    "referencePrice": 4500,
+    "pricingType": "fixed",
+    "features": [
+      "Touch Sensor",
+      "Defogger / anti-fog"
+    ],
+    "sourceId": "p6-09"
+  },
+  {
+    "slug": "modern-geometric-led-wall-mirror-for-bathroom-vanity",
+    "name": "Modern Geometric LED Wall Mirror for Bathroom Vanity",
+    "shape": "Designer",
+    "lighting": "LED mirror",
+    "description": "Geometric LED wall mirror with integrated edge lighting suited for bathrooms, bedrooms, and hallways.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_17635761259608444816.jpg",
+        "Designer LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p6-10"
+  },
+  {
+    "slug": "modern-led-bathroom-mirror-anti-fog-dimmable-lights-touch-sensor",
+    "name": "Modern LED Bathroom Mirror – Anti-Fog, Dimmable Lights, Touch Sensor",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Dimmable LED bathroom mirror with anti-fog and touch control, ideal for residential and commercial spaces.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Defogger / anti-fog, Touch Sensor.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Defogger / anti-fog",
+      "Touch Sensor"
+    ],
+    "sourceId": "p6-11"
+  },
+  {
+    "slug": "modern-led-bathroom-mirror-anti-fog-dimmable-lights-premium",
+    "name": "Modern LED Bathroom Mirror – Anti-Fog, Dimmable Lights (Premium)",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Stylish LED bathroom mirror with anti-fog coating and dimmable lights for homes, hotels, and spas.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Defogger / anti-fog.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Defogger / anti-fog"
+    ],
+    "sourceId": "p6-12"
+  },
+  {
+    "slug": "modern-led-bathroom-mirror-with-backlit-frame-vertical-design",
+    "name": "Modern LED Bathroom Mirror with Backlit Frame – Vertical Design",
+    "shape": "Full-Length",
+    "lighting": "LED mirror",
+    "description": "Vertical backlit LED mirror featuring energy-efficient lighting, slim modern profile,.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_16035298157490798175.jpg",
+        "Full-Length LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p6-13"
+  },
+  {
+    "slug": "modern-led-bathroom-mirror-with-lights-frameless-anti-fog-ip44",
+    "name": "Modern LED Bathroom Mirror with Lights – Frameless Anti-Fog IP44",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "ultra-thin vanity mirror with anti-fog technology, 3 color modes, and touch control.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Defogger / anti-fog, Touch Sensor, RGB / 3-Color.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Defogger / anti-fog",
+      "Touch Sensor",
+      "RGB / 3-Color"
+    ],
+    "sourceId": "p6-14"
+  },
+  {
+    "slug": "modern-led-mirror-elegant-soft-glow-wall-mirror",
+    "name": "Modern LED Mirror – Elegant Soft Glow Wall Mirror",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Ultra-wide modern LED mirror with soft ambient glow for contemporary homes and offices.",
+    "sizes": [
+      "W96 in × H24 in"
+    ],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p6-15"
+  },
+  {
+    "slug": "modern-led-washroom-mirror-with-anti-fog-backlight",
+    "name": "Modern LED Washroom Mirror with Anti-Fog & Backlight",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Premium LED washroom mirror with 3-colour anti-fog, elegant backlight, and dimmable touch control.",
+    "sizes": [
+      "W36 in × H48 in"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Defogger / anti-fog, Touch Sensor, RGB / 3-Color.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹8,300",
+    "referencePrice": 8300,
+    "pricingType": "fixed",
+    "features": [
+      "Defogger / anti-fog",
+      "Touch Sensor",
+      "RGB / 3-Color"
+    ],
+    "sourceId": "p6-16"
+  },
+  {
+    "slug": "rectangular-led-mirror-with-soft-backlighting-frameless",
+    "name": "Rectangular LED Mirror with Soft Backlighting | Frameless",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Rectangular frameless LED mirror with soft backlighting providing even illumination for daily grooming.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p10-01"
+  },
+  {
+    "slug": "rectangular-led-mirror-with-soft-gold-backlighting",
+    "name": "Rectangular LED Mirror with Soft Gold Backlighting",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Sleek frameless rectangular mirror with soft gold backlighting for warm modern bathroom ambiance.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Warm Light, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Warm Light",
+      "Backlit"
+    ],
+    "sourceId": "p10-02"
+  },
+  {
+    "slug": "rectangular-led-mirror-with-time-and-weather-display",
+    "name": "Rectangular LED Mirror with Time and Weather Display",
+    "shape": "Smart & Clock",
+    "lighting": "LED mirror",
+    "description": "Smart backlit rectangular LED mirror featuring integrated time and weather display with soft grooming illumination.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Clock, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_9987229738700906913.jpg",
+        "Smart & Clock LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Clock",
+      "Backlit"
+    ],
+    "sourceId": "p10-03"
+  },
+  {
+    "slug": "rectangular-led-mirror-with-yellow-backlighting",
+    "name": "Rectangular LED Mirror with Yellow Backlighting",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Rectangular LED mirror with warm yellow glow, ideal for relaxed vanity lighting in modern bathrooms.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Warm Light, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Warm Light",
+      "Backlit"
+    ],
+    "sourceId": "p10-04"
+  },
+  {
+    "slug": "residential-light-mirror-with-soft-glow-elegant-wall-mount",
+    "name": "Residential Light Mirror with Soft Glow – Elegant Wall Mount",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Stylish residential wall-mount mirror with soft ambient glow, and energy-saving LEDs.",
+    "sizes": [
+      "Size to be confirmed"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹7,500",
+    "referencePrice": 7500,
+    "pricingType": "fixed",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p10-05"
+  },
+  {
+    "slug": "round-chain-link-frosted-led-mirror-decorative-backlit",
+    "name": "Round Chain-Link Frosted LED Mirror – Decorative Backlit",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Round LED mirror with frosted chain-link ring pattern, touch control, and ambient backlighting.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Frosted Edge, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Frosted Edge",
+      "Backlit"
+    ],
+    "sourceId": "p10-06"
+  },
+  {
+    "slug": "round-frosted-edge-led-mirror-with-ambient-glow",
+    "name": "Round Frosted Edge LED Mirror with Ambient Glow",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Round frosted-edge LED mirror with soft ambient glow and touch sensor for bathrooms and salons.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Frosted Edge.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Frosted Edge"
+    ],
+    "sourceId": "p10-07"
+  },
+  {
+    "slug": "round-led-bathroom-mirror-with-backlit-frame-touch-sensor-80cm",
+    "name": "Round LED Bathroom Mirror with Backlit Frame – Touch Sensor (80cm)",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "80cm round LED bathroom mirror with backlit frame and responsive touch sensor control.",
+    "sizes": [
+      "80 cm dia"
+    ],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Backlit"
+    ],
+    "sourceId": "p10-08"
+  },
+  {
+    "slug": "round-led-bathroom-mirror-with-leather-strap-modern-backlit",
+    "name": "Round LED Bathroom Mirror with Leather Strap – Modern Backlit",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Round LED mirror hanging from a stylish leather strap with warm backlit LED illumination.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p10-09"
+  },
+  {
+    "slug": "round-led-bathroom-mirror-with-touch-control-backlit-frame",
+    "name": "Round LED Bathroom Mirror with Touch Control & Backlit Frame",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Minimalist round LED mirror featuring touch control and even backlit halo frame lighting.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Backlit"
+    ],
+    "sourceId": "p10-10"
+  },
+  {
+    "slug": "round-led-mirror-with-backlighting-modern-bathroom-mirror",
+    "name": "Round LED Mirror with Backlighting | Modern Bathroom Mirror",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Modern round backlit LED mirror delivering soft, shadow-free illumination for everyday grooming.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p10-11"
+  },
+  {
+    "slug": "round-led-mirror-with-greek-key-frame-digital-display",
+    "name": "Round LED Mirror with Greek Key Frame & Digital Display",
+    "shape": "Smart & Clock",
+    "lighting": "LED mirror",
+    "description": "Round LED mirror featuring Greek key etched frame, digital clock display, touch sensor, and anti-fog tech.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Clock, Touch Sensor, Defogger / anti-fog.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_9987229738700906913.jpg",
+        "Smart & Clock LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Clock",
+      "Touch Sensor",
+      "Defogger / anti-fog"
+    ],
+    "sourceId": "p10-12"
+  },
+  {
+    "slug": "round-led-mirror-with-stylish-bladed-edge-for-modern-homes",
+    "name": "Round LED Mirror with Stylish Bladed Edge for Modern Homes",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Round bladed-edge LED mirror with energy-efficient glow suited for bathrooms, living rooms, or hallways.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p10-13"
+  },
+  {
+    "slug": "round-waterproof-illuminated-led-bathroom-mirror-with-touch-sensor",
+    "name": "Round Waterproof Illuminated LED Bathroom Mirror with Touch Sensor",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "round illuminated mirror with halo light effect and intuitive touch sensor.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Defogger / anti-fog.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Defogger / anti-fog"
+    ],
+    "sourceId": "p10-14"
+  },
+  {
+    "slug": "salon-led-mirror-with-full-length-lighting-for-professional-use",
+    "name": "Salon LED Mirror with Full-Length Lighting for Professional Use",
+    "shape": "Full-Length",
+    "lighting": "LED mirror",
+    "description": "Wall-mounted full-length LED salon mirror delivering uniform illumination and commercial durability.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_16035298157490798175.jpg",
+        "Full-Length LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p10-15"
+  },
+  {
+    "slug": "sleek-rectangular-frameless-led-wall-mirror-with-sensor",
+    "name": "Sleek Rectangular Frameless LED Wall Mirror with Sensor",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "24-inch rectangular frameless LED wall mirror with touchless sensor and bright modern lighting.",
+    "sizes": [
+      "24 in wide"
+    ],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Frameless.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Frameless"
+    ],
+    "sourceId": "p10-16"
+  },
+  {
+    "slug": "wavy-led-backlit-mirror-designer-flower-shape-for-bathrooms",
+    "name": "Wavy LED Backlit Mirror – Designer Flower Shape for Bathrooms",
+    "shape": "Designer",
+    "lighting": "LED mirror",
+    "description": "Flower-shaped wavy LED backlit mirror crafted for modern, boho, and luxury bathroom interiors.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_17635761259608444816.jpg",
+        "Designer LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p12-01"
+  },
+  {
+    "slug": "wide-backlit-bathroom-led-light-mirror",
+    "name": "WIDE BACKLIT BATHROOM LED LIGHT MIRROR",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Extra-wide backlit vanity mirror (W60″ × H24″) ideal for double basins, dressing tables, and makeup stations.",
+    "sizes": [
+      "W60 in × H24 in"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹7,900",
+    "referencePrice": 7900,
+    "pricingType": "fixed",
+    "features": [
+      "Backlit"
+    ],
+    "sourceId": "p12-02"
+  },
+  {
+    "slug": "auraluxe-mandala-led-mirror-golden-glow-round-mirror",
+    "name": "AuraLuxe Mandala LED Mirror – Golden Glow Round Mirror",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Intricate mandala-patterned round LED mirror with golden glow backlighting and smart touch sensor.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Warm Light, Touch Sensor, Etched Art.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Warm Light",
+      "Touch Sensor",
+      "Etched Art"
+    ],
+    "sourceId": "cat-01"
+  },
+  {
+    "slug": "auralux-luxury-round-led-mirror-dual-glow-smart-mirror",
+    "name": "AuraLux Luxury Round LED Mirror – Dual Glow Smart Mirror",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Luxury round LED mirror with dual halo lighting, smart touch sensors, and golden glow.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Warm Light, Touch Sensor.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Warm Light",
+      "Touch Sensor"
+    ],
+    "sourceId": "cat-02"
+  },
+  {
+    "slug": "aurora-glow-gold-round-led-mirror-with-digital-clock",
+    "name": "Aurora Glow Gold Round LED Mirror with Digital Clock",
+    "shape": "Smart & Clock",
+    "lighting": "LED mirror",
+    "description": "Gold-framed round LED mirror with soft halo lighting and built-in digital clock display.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Clock, Warm Light.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_9987229738700906913.jpg",
+        "Smart & Clock LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Clock",
+      "Warm Light"
+    ],
+    "sourceId": "cat-03"
+  },
+  {
+    "slug": "aurora-wide-light-mirror-anti-fog-dimmable-leds",
+    "name": "Aurora Wide Light Mirror – Anti-Fog & Dimmable LEDs",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Frameless square/wide LED bathroom mirror with anti-fog technology and dimmable lighting.",
+    "sizes": [
+      "W36 in × H36 in"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Defogger / anti-fog, Touch Sensor.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹6,800",
+    "referencePrice": 6800,
+    "pricingType": "fixed",
+    "features": [
+      "Defogger / anti-fog",
+      "Touch Sensor"
+    ],
+    "sourceId": "cat-04"
+  },
+  {
+    "slug": "autumn-tree-led-bathroom-mirror-nature-inspired",
+    "name": "Autumn Tree LED Bathroom Mirror – Nature-Inspired",
+    "shape": "Designer",
+    "lighting": "LED mirror",
+    "description": "Nature-inspired LED bathroom mirror featuring an etched autumn tree motif, touch sensor, and anti-fog tech.",
+    "sizes": [
+      "Size to be confirmed"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Defogger / anti-fog, Etched Art.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_17635761259608444816.jpg",
+        "Designer LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹6,499",
+    "referencePrice": 6499,
+    "pricingType": "fixed",
+    "features": [
+      "Touch Sensor",
+      "Defogger / anti-fog",
+      "Etched Art"
+    ],
+    "sourceId": "cat-05"
+  },
+  {
+    "slug": "double-frame-rectangular-led-mirror-dual-glow",
+    "name": "Double Frame Rectangular LED Mirror – Dual Glow",
+    "shape": "Rectangle",
+    "lighting": "LED mirror",
+    "description": "Frameless rectangular mirror featuring inner and outer LED rings with touch sensor controls.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_6235935897492526967.jpg",
+        "Rectangle LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Backlit"
+    ],
+    "sourceId": "cat-06"
+  },
+  {
+    "slug": "twinkling-stars-led-bathroom-mirror-starry-design",
+    "name": "Twinkling Stars LED Bathroom Mirror – Starry Design",
+    "shape": "Designer",
+    "lighting": "LED mirror",
+    "description": "Illuminated LED bathroom mirror with twinkling starry pattern and intuitive touch sensor.",
+    "sizes": [
+      "Size to be confirmed"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Etched Art.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_17635761259608444816.jpg",
+        "Designer LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹7,499",
+    "referencePrice": 7499,
+    "pricingType": "fixed",
+    "features": [
+      "Touch Sensor",
+      "Etched Art"
+    ],
+    "sourceId": "cat-07"
+  },
+  {
+    "slug": "greek-key-motif-led-round-bathroom-mirror",
+    "name": "Greek Key Motif LED Round Bathroom Mirror",
+    "shape": "Round",
+    "lighting": "LED mirror",
+    "description": "Classic Greek key motif round LED mirror with touch sensor controls and anti-fog demister.",
+    "sizes": [
+      "Size to be confirmed"
+    ],
+    "custom": false,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Defogger / anti-fog, Etched Art.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_2577073494706366393.jpg",
+        "Round LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹7,599",
+    "referencePrice": 7599,
+    "pricingType": "fixed",
+    "features": [
+      "Touch Sensor",
+      "Defogger / anti-fog",
+      "Etched Art"
+    ],
+    "sourceId": "cat-08"
+  },
+  {
+    "slug": "halo-tall-light-mirror-full-length-360-ambient-led",
+    "name": "Halo Tall Light Mirror – Full-Length 360° Ambient LED",
+    "shape": "Full-Length",
+    "lighting": "LED mirror",
+    "description": "Full-length Halo Tall Light Mirror with 360° ambient LED lighting and touch controls.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Touch Sensor, Backlit.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_16035298157490798175.jpg",
+        "Full-Length LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Touch Sensor",
+      "Backlit"
+    ],
+    "sourceId": "cat-09"
+  },
+  {
+    "slug": "360-led-ring-light-smart-mirror-clock-display",
+    "name": "360° LED Ring Light Smart Mirror – Clock Display",
+    "shape": "Smart & Clock",
+    "lighting": "LED mirror",
+    "description": "Round wall-mounted smart dressing mirror with 360° ring lighting, touch sensor, and digital clock.",
+    "sizes": [],
+    "custom": true,
+    "options": [],
+    "specs": [
+      "Design features requested: Clock, Touch Sensor.",
+      "Exact dimensions, finish, LED controls and accessories are subject to confirmation.",
+      "Confirm availability, warranty, electrical requirements, packaging and delivery charges in your quotation."
+    ],
+    "images": [
+      [
+        "../reference-images/watermarked_img_9987229738700906913.jpg",
+        "Smart & Clock LED mirror style reference — exact design may differ"
+      ]
+    ],
+    "reference": true,
+    "price": "Indicative ₹1,100 / sq ft",
+    "referencePrice": 1100,
+    "pricingType": "sqft",
+    "features": [
+      "Clock",
+      "Touch Sensor"
+    ],
+    "sourceId": "cat-10"
   }
 ]
