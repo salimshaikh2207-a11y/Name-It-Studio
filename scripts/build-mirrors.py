@@ -36,7 +36,7 @@ for p in items:
         share = base+cover
     tags = e(p['shape']+' · '+p['lighting'])
     price = e(p.get('price') or 'Request a quotation')
-    ref_note = '<p class="reference-label">Design reference · Final finish subject to approval</p>' if p.get('reference') else ''
+    ref_note = '<p class="reference-label">AI-generated design preview · Final finish subject to approval</p>' if p.get('generatedPreview') else ('<p class="reference-label">Design reference · Final finish subject to approval</p>' if p.get('reference') else '')
     quote_note = 'Indicative price only. Confirm final price, dimensions and features before ordering. ' if p.get('referencePrice') else ''
     sizes = p['sizes'] + (['Custom size'] if p['custom'] else [])
     summary = e(' / '.join(sizes))
@@ -70,9 +70,9 @@ for p in items:
         sitemap = sitemap.replace('</urlset>',f'  <url>{loc}</url>\n</urlset>')
 active = {f'{base}/led-mirrors/{p["slug"]}/' for p in items}
 sitemap = re.sub(r'\s*<url>\s*<loc>https://nameitstudio\.in/led-mirrors/[^/<]+/</loc>[\s\S]*?</url>', lambda m: m.group(0) if re.search(r'<loc>([^<]+)</loc>',m.group(0)).group(1) in active else '', sitemap)
-if (folder/'collection-hero.jpg').is_file():
-    hero_html = '<a href="#designs"><img class="mirror-photo" src="/led-mirrors/collection-hero.jpg" alt="Warm backlit round LED mirror above a vanity"></a>'
-    share = base+'/led-mirrors/collection-hero.jpg'
+if (folder/'collection-hero-v2.webp').is_file():
+    hero_html = '<a href="#designs"><img class="mirror-photo" src="/led-mirrors/collection-hero-v2.webp" alt="Warm backlit round LED mirror above a vanity"></a>'
+    share = base+'/led-mirrors/collection-hero-v2.webp'
 pages[folder/'index.html'] = listing.substitute(cards='\n'.join(cards),hero=hero_html,cover=share)
 ET.fromstring(sitemap)
 pages[root/'sitemap.xml'] = sitemap

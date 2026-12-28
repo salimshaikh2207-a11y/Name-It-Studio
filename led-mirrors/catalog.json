@@ -22,6 +22,10 @@
     ],
     "images": [
       [
+        "studio.webp",
+        "Aurelia Glow Backlit Mirror — studio design preview"
+      ],
+      [
         "0.webp",
         "Illuminated mirror above a vanity"
       ],
@@ -37,7 +41,8 @@
         "3.webp",
         "Size guide for the 18 × 24 inch model"
       ]
-    ]
+    ],
+    "generatedPreview": true
   },
   {
     "slug": "anti-fog-led-wash-basin-mirror-with-defogger-premium-illuminated-bathroom-mirror",
@@ -55,8 +60,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Anti-Fog LED Wash Basin Mirror with Defogger – Premium Illuminated Bathroom Mirror — supplied design reference"
+        "studio.webp",
+        "Anti-Fog LED Wash Basin Mirror with Defogger – Premium Illuminated Bathroom Mirror — studio design preview"
       ]
     ],
     "reference": true,
@@ -67,7 +72,8 @@
       "Defogger / anti-fog",
       "Backlit"
     ],
-    "sourceId": "p1-02"
+    "sourceId": "p1-02",
+    "generatedPreview": true
   },
   {
     "slug": "apple-shape-led-bathroom-mirror-with-backlit-glow",
@@ -85,8 +91,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Apple Shape LED Bathroom Mirror with Backlit Glow — supplied design reference"
+        "studio.webp",
+        "Apple Shape LED Bathroom Mirror with Backlit Glow — studio design preview"
       ]
     ],
     "reference": true,
@@ -96,7 +102,8 @@
     "features": [
       "Backlit"
     ],
-    "sourceId": "p1-03"
+    "sourceId": "p1-03",
+    "generatedPreview": true
   },
   {
     "slug": "auraglow-round-led-mirror-with-warm-dual-ring-light",
@@ -114,8 +121,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "AuraGlow Round LED Mirror with Warm Dual Ring Light — supplied design reference"
+        "studio.webp",
+        "AuraGlow Round LED Mirror with Warm Dual Ring Light — studio design preview"
       ]
     ],
     "reference": true,
@@ -127,7 +134,8 @@
       "Touch Sensor",
       "Defogger / anti-fog"
     ],
-    "sourceId": "p1-06"
+    "sourceId": "p1-06",
+    "generatedPreview": true
   },
   {
     "slug": "belgium-style-led-mirror-with-frosted-lighting",
@@ -145,8 +153,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Belgium Style LED Mirror with Frosted Lighting — supplied design reference"
+        "studio.webp",
+        "Belgium Style LED Mirror with Frosted Lighting — studio design preview"
       ]
     ],
     "reference": true,
@@ -157,7 +165,8 @@
       "Touch Sensor",
       "Frosted Edge"
     ],
-    "sourceId": "p1-10"
+    "sourceId": "p1-10",
+    "generatedPreview": true
   },
   {
     "slug": "bluetooth-music-wall-mirror-smarttouch-intelligence-display",
@@ -175,8 +184,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Bluetooth Music Wall Mirror – SmartTouch Intelligence Display — supplied design reference"
+        "studio.webp",
+        "Bluetooth Music Wall Mirror – SmartTouch Intelligence Display — studio design preview"
       ]
     ],
     "reference": true,
@@ -189,7 +198,8 @@
       "Bluetooth",
       "Backlit"
     ],
-    "sourceId": "p1-12"
+    "sourceId": "p1-12",
+    "generatedPreview": true
   },
   {
     "slug": "chevron-strip-touch-sensor-led-bathroom-mirror",
@@ -207,8 +217,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Chevron Strip Touch Sensor LED Bathroom Mirror — supplied design reference"
+        "studio.webp",
+        "Chevron Strip Touch Sensor LED Bathroom Mirror — studio design preview"
       ]
     ],
     "reference": true,
@@ -219,7 +229,8 @@
       "Touch Sensor",
       "Backlit"
     ],
-    "sourceId": "p1-15"
+    "sourceId": "p1-15",
+    "generatedPreview": true
   },
   {
     "slug": "lumolite-oval-led-mirror-with-warm-backlight-touch-sensor",
@@ -237,8 +248,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "LumoLite Oval LED Mirror with Warm Backlight & Touch Sensor — supplied design reference"
+        "studio.webp",
+        "LumoLite Oval LED Mirror with Warm Backlight & Touch Sensor — studio design preview"
       ]
     ],
     "reference": true,
@@ -250,7 +261,8 @@
       "Touch Sensor",
       "Defogger / anti-fog"
     ],
-    "sourceId": "p6-03"
+    "sourceId": "p6-03",
+    "generatedPreview": true
   },
   {
     "slug": "rectangular-led-mirror-with-soft-gold-backlighting",
@@ -268,8 +280,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Rectangular LED Mirror with Soft Gold Backlighting — supplied design reference"
+        "studio.webp",
+        "Rectangular LED Mirror with Soft Gold Backlighting — studio design preview"
       ]
     ],
     "reference": true,
@@ -280,7 +292,8 @@
       "Warm Light",
       "Backlit"
     ],
-    "sourceId": "p10-02"
+    "sourceId": "p10-02",
+    "generatedPreview": true
   },
   {
     "slug": "rectangular-led-mirror-with-time-and-weather-display",
@@ -298,8 +311,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Rectangular LED Mirror with Time and Weather Display — supplied design reference"
+        "studio.webp",
+        "Rectangular LED Mirror with Time and Weather Display — studio design preview"
       ]
     ],
     "reference": true,
@@ -310,7 +323,8 @@
       "Clock",
       "Backlit"
     ],
-    "sourceId": "p10-03"
+    "sourceId": "p10-03",
+    "generatedPreview": true
   },
   {
     "slug": "round-led-bathroom-mirror-with-leather-strap-modern-backlit",
@@ -328,8 +342,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Round LED Bathroom Mirror with Leather Strap – Modern Backlit — supplied design reference"
+        "studio.webp",
+        "Round LED Bathroom Mirror with Leather Strap – Modern Backlit — studio design preview"
       ]
     ],
     "reference": true,
@@ -339,7 +353,8 @@
     "features": [
       "Backlit"
     ],
-    "sourceId": "p10-09"
+    "sourceId": "p10-09",
+    "generatedPreview": true
   },
   {
     "slug": "salon-led-mirror-with-full-length-lighting-for-professional-use",
@@ -357,8 +372,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Salon LED Mirror with Full-Length Lighting for Professional Use — supplied design reference"
+        "studio.webp",
+        "Salon LED Mirror with Full-Length Lighting for Professional Use — studio design preview"
       ]
     ],
     "reference": true,
@@ -368,7 +383,8 @@
     "features": [
       "Backlit"
     ],
-    "sourceId": "p10-15"
+    "sourceId": "p10-15",
+    "generatedPreview": true
   },
   {
     "slug": "wavy-led-backlit-mirror-designer-flower-shape-for-bathrooms",
@@ -386,8 +402,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Wavy LED Backlit Mirror – Designer Flower Shape for Bathrooms — supplied design reference"
+        "studio.webp",
+        "Wavy LED Backlit Mirror – Designer Flower Shape for Bathrooms — studio design preview"
       ]
     ],
     "reference": true,
@@ -397,7 +413,8 @@
     "features": [
       "Backlit"
     ],
-    "sourceId": "p12-01"
+    "sourceId": "p12-01",
+    "generatedPreview": true
   },
   {
     "slug": "auraluxe-mandala-led-mirror-golden-glow-round-mirror",
@@ -415,8 +432,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "AuraLuxe Mandala LED Mirror – Golden Glow Round Mirror — supplied design reference"
+        "studio.webp",
+        "AuraLuxe Mandala LED Mirror – Golden Glow Round Mirror — studio design preview"
       ]
     ],
     "reference": true,
@@ -428,7 +445,8 @@
       "Touch Sensor",
       "Etched Art"
     ],
-    "sourceId": "cat-01"
+    "sourceId": "cat-01",
+    "generatedPreview": true
   },
   {
     "slug": "autumn-tree-led-bathroom-mirror-nature-inspired",
@@ -448,8 +466,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Autumn Tree LED Bathroom Mirror – Nature-Inspired — supplied design reference"
+        "studio.webp",
+        "Autumn Tree LED Bathroom Mirror – Nature-Inspired — studio design preview"
       ]
     ],
     "reference": true,
@@ -461,7 +479,8 @@
       "Defogger / anti-fog",
       "Etched Art"
     ],
-    "sourceId": "cat-05"
+    "sourceId": "cat-05",
+    "generatedPreview": true
   },
   {
     "slug": "twinkling-stars-led-bathroom-mirror-starry-design",
@@ -481,8 +500,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Twinkling Stars LED Bathroom Mirror – Starry Design — supplied design reference"
+        "studio.webp",
+        "Twinkling Stars LED Bathroom Mirror – Starry Design — studio design preview"
       ]
     ],
     "reference": true,
@@ -493,7 +512,8 @@
       "Touch Sensor",
       "Etched Art"
     ],
-    "sourceId": "cat-07"
+    "sourceId": "cat-07",
+    "generatedPreview": true
   },
   {
     "slug": "greek-key-motif-led-round-bathroom-mirror",
@@ -513,8 +533,8 @@
     ],
     "images": [
       [
-        "main.jpg",
-        "Greek Key Motif LED Round Bathroom Mirror — supplied design reference"
+        "studio.webp",
+        "Greek Key Motif LED Round Bathroom Mirror — studio design preview"
       ]
     ],
     "reference": true,
@@ -526,6 +546,7 @@
       "Defogger / anti-fog",
       "Etched Art"
     ],
-    "sourceId": "cat-08"
+    "sourceId": "cat-08",
+    "generatedPreview": true
   }
 ]
