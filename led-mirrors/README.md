@@ -8,3 +8,5 @@
 Imported designs can reference one shared category photo using "../reference-images/<filename>.jpg".
 Set reference=true when an image shows a category rather than the exact design. Include indicative
 price wording pending the seller's final quote. Do not advertise guaranteed features or installation.
+
+Curated catalogue (18 supplied designs plus Aurelia): keep a product-specific image in each product directory. Use the catalogue record as the source of truth. Removed designs must be excluded from catalog.json and sitemap.xml; keep a noindex redirect from the old URL to the collection instead of leaving obsolete product pages live.

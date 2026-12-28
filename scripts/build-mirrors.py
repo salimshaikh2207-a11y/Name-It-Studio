@@ -36,7 +36,7 @@ for p in items:
         share = base+cover
     tags = e(p['shape']+' · '+p['lighting'])
     price = e(p.get('price') or 'Request a quotation')
-    ref_note = '<p class="reference-label">Shared style reference · Exact design subject to approval</p>' if p.get('reference') else ''
+    ref_note = '<p class="reference-label">Design reference · Final finish subject to approval</p>' if p.get('reference') else ''
     quote_note = 'Indicative price only. Confirm final price, dimensions and features before ordering. ' if p.get('referencePrice') else ''
     sizes = p['sizes'] + (['Custom size'] if p['custom'] else [])
     summary = e(' / '.join(sizes))
@@ -50,6 +50,8 @@ for p in items:
     <meta property="og:image" content="{base}{cover}">"""
     thumbs = ''.join(f'<a href="{src}" aria-current="{str(i==0).lower()}"><img src="{src}" alt="{caption}"></a>'
                      for i,(src,caption) in enumerate(photos))
+    if len(photos) == 1:
+        thumbs = ''
     choices = ''.join(f'<option>{e(s)}</option>' for s in sizes)
     options = ''.join(f'<label><input type="checkbox" value="{e(o)}"> {e(o)} (quoted separately)</label>' for o in p['options'])
     specs = ''.join(f'<li>{e(s)}</li>' for s in p['specs'])
@@ -66,6 +68,11 @@ for p in items:
     loc = f'<loc>{base}{url}</loc>'
     if loc not in sitemap:
         sitemap = sitemap.replace('</urlset>',f'  <url>{loc}</url>\n</urlset>')
+active = {f'{base}/led-mirrors/{p["slug"]}/' for p in items}
+sitemap = re.sub(r'\s*<url>\s*<loc>https://nameitstudio\.in/led-mirrors/[^/<]+/</loc>[\s\S]*?</url>', lambda m: m.group(0) if re.search(r'<loc>([^<]+)</loc>',m.group(0)).group(1) in active else '', sitemap)
+if (folder/'collection-hero.jpg').is_file():
+    hero_html = '<a href="#designs"><img class="mirror-photo" src="/led-mirrors/collection-hero.jpg" alt="Warm backlit round LED mirror above a vanity"></a>'
+    share = base+'/led-mirrors/collection-hero.jpg'
 pages[folder/'index.html'] = listing.substitute(cards='\n'.join(cards),hero=hero_html,cover=share)
 ET.fromstring(sitemap)
 pages[root/'sitemap.xml'] = sitemap
