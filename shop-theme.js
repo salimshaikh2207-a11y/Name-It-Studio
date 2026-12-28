@@ -22,33 +22,30 @@ const more=document.getElementById('more-options');function reveal(target){if(mo
 function setupNavigation(){
  const header=document.querySelector('.shop-header'),nav=header?.querySelector('nav');if(!header||!nav)return;
  nav.classList.add('nis-nav');
- nav.innerHTML='<a href="/">Home</a><a href="/catalogue/">Shop designs</a><a href="/customize/">Customise</a><a href="/how-to-order/">How to order</a><a href="/#quick-enquiry">Get a quote</a>';
+ nav.innerHTML='<a href="/">Home</a><a href="/catalogue/">Shop designs</a><a href="/led-mirrors/">LED Mirrors</a><a href="/customize/">Customise</a><a href="/how-to-order/">How to order</a><a href="/#quick-enquiry">Get a quote</a>';
  const menu=document.createElement('button');menu.type='button';menu.className='nav-toggle';menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open site menu');menu.innerHTML='<span>Menu</span><span aria-hidden="true">☰</span>';nav.before(menu);
  const setOpen=open=>{header.classList.toggle('nav-open',open);menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close site menu':'Open site menu');menu.lastElementChild.textContent=open?'×':'☰'};
  menu.addEventListener('click',()=>setOpen(!header.classList.contains('nav-open')));nav.addEventListener('click',e=>{if(e.target.closest('a'))setOpen(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
- const path=location.pathname;nav.querySelectorAll('a').forEach(a=>{const href=a.getAttribute('href');if((href==='/'&&path==='/')||(href==='/catalogue/'&&path.startsWith('/catalogue'))||(href==='/how-to-order/'&&path.startsWith('/how-to-order')))a.setAttribute('aria-current','page')});
- if(!document.querySelector('.mobile-quick-nav')){const dock=document.createElement('div');dock.className='mobile-quick-nav';dock.setAttribute('role','navigation');dock.setAttribute('aria-label','Quick actions');dock.innerHTML='<a href="/catalogue/"><span aria-hidden="true">⌕</span>Shop</a><a href="/#quick-enquiry"><span aria-hidden="true">✦</span>Get 4 Designs</a><a class="quick-call" href="tel:+919082405720"><span aria-hidden="true">☎</span>Call Us</a><a class="quick-whatsapp" href="https://wa.me/919082405720" target="_blank" rel="noopener noreferrer"><span aria-hidden="true"></span>WhatsApp</a>';document.body.append(dock)}
+ const path=location.pathname;nav.querySelectorAll('a').forEach(a=>{const href=a.getAttribute('href');if((href==='/'&&path==='/')||(href==='/catalogue/'&&path.startsWith('/catalogue'))||(href==='/how-to-order/'&&path.startsWith('/how-to-order'))||(href==='/led-mirrors/'&&path.startsWith('/led-mirrors/')))a.setAttribute('aria-current','page')});
+ if(!document.querySelector('.mobile-quick-nav')){const dock=document.createElement('div');dock.className='mobile-quick-nav';dock.setAttribute('role','navigation');dock.setAttribute('aria-label','Quick actions');dock.innerHTML='<a href="/catalogue/"><span aria-hidden="true">⌕</span>Shop</a><a href="/#quick-enquiry"><span aria-hidden="true">✦</span>Get 4 Designs</a><a class="quick-call" href="tel:+919082405720"><span aria-hidden="true">☎</span>Call</a><a class="quick-whatsapp" href="https://wa.me/919082405720" target="_blank" rel="noopener noreferrer"><span aria-hidden="true"></span>WhatsApp</a>';document.body.append(dock)}
 }
 function setupSocialLinks(){
  const footer=document.querySelector('.footer-contact');
  if(footer&&!footer.querySelector('.social-links-inline')){
   const social=document.createElement('div');social.className='social-links-inline';social.setAttribute('aria-label','Name It Studio social media');
-  social.innerHTML='<a href="https://www.instagram.com/nameitstudio.in/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span> Instagram</a><a href="https://www.facebook.com/profile.php?id=1320468437817367" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">f</span> Facebook</a><a href="https://share.google/3INrXMV6OXjq8HobA" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">G</span> Google</a>';
+  social.innerHTML='<a href="https://www.instagram.com/nameitstudio.in/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg> Instagram</a><a href="https://www.facebook.com/profile.php?id=1320468437817367" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M14 21v-8h2.7l.4-3H14V8c0-.9.3-1.5 1.6-1.5h1.6V3.8a18 18 0 0 0-2.4-.2c-2.8 0-4.8 1.7-4.8 4.9V10H7v3h3v8z"/></svg> Facebook</a><a href="https://share.google/3INrXMV6OXjq8HobA" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2.1H12v4h5.4a4.7 4.7 0 0 1-2 3.1v2.6h3.3c1.9-1.8 2.9-4.3 2.9-7.6zM12 22c2.7 0 5-.9 6.7-2.2l-3.3-2.6a6 6 0 0 1-9-3.3H3v2.7A10 10 0 0 0 12 22zM6.4 14a6 6 0 0 1 0-4V7.3H3a10 10 0 0 0 0 9.4zM12 6c1.5 0 2.8.5 3.9 1.5l2.9-2.9A9.8 9.8 0 0 0 3 7.3L6.4 10A6 6 0 0 1 12 6z"/></svg> Google</a>';
   footer.append(social);
  }
- document.querySelectorAll('.studio-footer,.footer-contact').forEach(node=>{if(!node.querySelector('a[href="/privacy/"]')){const a=document.createElement('a');a.href='/privacy/';a.textContent='Privacy & enquiries';a.className='nis-privacy-link';node.append(a);}});
+ document.querySelectorAll('.studio-footer').forEach(node=>{const links=[...node.querySelectorAll('a[href="/privacy/"]')];links.slice(1).forEach(a=>a.remove());if(!links.length){const a=document.createElement('a');a.href='/privacy/';a.textContent='Privacy & enquiries';a.className='nis-privacy-link';(node.querySelector('.footer-contact')||node).append(a);}});
 }
 function setupCallOption(){
  const phone='+91 90824 05720',tel='tel:+919082405720';
  document.querySelectorAll('.footer-contact').forEach(footer=>{
-  if(footer.querySelector('.footer-call'))return;
+  if(footer.querySelector('a[href="tel:+919082405720"]'))return;
   const a=document.createElement('a');a.className='footer-call';a.href=tel;a.innerHTML='<small>CALL US</small>'+phone+' ';
   const social=footer.querySelector('.social-links-inline');if(social)footer.insertBefore(a,social);else footer.append(a);
  });
- if(!document.querySelector('.site-call-cta')){
-  const a=document.createElement('a');a.className='site-call-cta';a.href=tel;a.setAttribute('aria-label','Call Name It Studio at '+phone);
-  a.innerHTML='<span aria-hidden="true">☎</span><strong>Call us</strong><small>'+phone+'</small>';document.body.append(a);
- }
+ document.querySelectorAll('.site-call-cta').forEach(a=>a.remove());
 }
 function setupVisitorLeadForm(){
  const form=document.getElementById('visitor-lead-form');if(!form)return;
@@ -71,8 +68,8 @@ function setupVisitorLeadForm(){
   const d=selectedDesign(),w=Number(width?.value||0),h=Number(height?.value||0);
   if(width&&height){width.min=height.min=String(d?.minDimension||1);width.required=height.required=!!d?.minDimension;height.setCustomValidity(d?.minDimension&&d.shape==='Round'&&w!==h?'Use the same diameter in both fields.':'');}
   if(d&&w>=Number(d.minDimension||1)&&h>=Number(d.minDimension||1)&&(!d.minDimension||d.shape!=='Round'||w===h)){
-   const area=w*h,total=Math.round(area*Number(d.pricePerSqIn||0));
-   estimate.innerHTML='<strong>Estimated price: '+money(total)+'</strong><span>'+w+' × '+h+' in = '+area.toFixed(2)+' sq in × '+money(d.pricePerSqIn)+'</span><small>Estimate only. Final total is confirmed after artwork and production details are approved.</small>';
+   const area=w*h,total=Math.round(area*Number(d.pricePerSqIn||0)+Number(d.priceExtra||0));
+   estimate.innerHTML='<strong>Estimated price: '+money(total)+'</strong><span>'+w+' × '+h+' in = '+area.toFixed(2)+' sq in × '+money(d.pricePerSqIn)+(d.priceExtra ? ' + '+money(d.priceExtra)+' top-light fixture' : '')+'</span><small>Estimate only. Final total is confirmed after artwork and production details are approved.</small>';
    estimate.dataset.estimate=String(total);estimate.dataset.area=area.toFixed(2);estimate.dataset.rate=String(d.pricePerSqIn);
    const key=d.id+'|'+w+'|'+h;
    if(key!==lastEstimateKey){lastEstimateKey=key;nis_track_event('price_estimate',{design_id:d.id,material:d.category,width_in:w,height_in:h,area_sq_in:Number(area.toFixed(2)),rate_per_sq_in:d.pricePerSqIn,estimated_price:total});}

@@ -203,7 +203,8 @@
     "shippingCharge": 150,
     "customSizesAvailable": true,
     "leadTime": "3–5 working days",
-    "imageSetType": "illustrative-preview"
+    "imageSetType": "illustrative-preview",
+    "priceNote": "Premium tier: digital print and raised 3D gold lettering"
   },
   {
     "id": "N126",
@@ -376,7 +377,7 @@
   {
     "id": "N123",
     "name": "Family Photo House LED Acrylic Nameplate",
-    "category": "Nameplate",
+    "category": "Acrylic",
     "collection": "Nameplates",
     "description": "A curved house-shaped acrylic frame brings together your family names, house number and a UV-printed photo. Warm white LEDs light up the raised lettering and bird motif.",
     "images": [
@@ -418,7 +419,7 @@
   {
     "id": "N122",
     "name": "Jai Mata Di Oval LED Nameplate",
-    "category": "Nameplate",
+    "category": "Engraved Mandala",
     "collection": "Devotional décor",
     "description": "Maa Durga’s eyes, a four-dot devotional swastik and raised red “जय माता दी” lettering sit on a cream woodgrain-look face with a gold-tone rim. Warm LEDs illuminate the motifs, lettering and personalised flat number.",
     "images": [
@@ -455,7 +456,8 @@
     "shippingCharge": 150,
     "customSizesAvailable": true,
     "leadTime": "3–5 working days",
-    "imageSetType": "illustrative-preview"
+    "imageSetType": "illustrative-preview",
+    "priceNote": "Premium tier: textured face and raised illuminated motifs"
   },
   {
     "id": "N121",
@@ -808,7 +810,7 @@
   {
     "id": "N113",
     "name": "Ammi’s Home Black & Gold Floral LED Nameplate",
-    "category": "Nameplate",
+    "category": "Acrylic",
     "collection": "Devotional décor",
     "description": "A glossy black nameplate with raised gold lettering, Arabic and Urdu calligraphy, and a detailed floral spray. A gold inner border with a rounded right end frames the design. Warm white LED outlines the border, lettering and floral motif for a softly lit entrance.",
     "images": [
@@ -1027,7 +1029,8 @@
     ],
     "imageSetStatus": "complete",
     "imageSetType": "illustrative-preview",
-    "powerCableAttached": true
+    "powerCableAttached": true,
+    "priceNote": "Premium tier: curved charcoal layer"
   },
   {
     "id": "N108",
@@ -1919,7 +1922,7 @@
     "collection": "Nameplates",
     "pricePerSqIn": 15,
     "priceExtra": 100,
-    "productionNotes": "Acrylic base · Black finish · Gold mirror acrylic lettering · Cool white top light · Starting size: 10 × 16 inches, ₹2,500 (includes ₹100 extra) + ₹150 delivery · Custom sizes · English, Hindi and Marathi · Hanging mount · 3–5 working days from confirmation. Power cable attached. Includes cool white top light. Marked leaf and yellow script are excluded.",
+    "productionNotes": "Acrylic base · Black finish · Gold mirror acrylic lettering · Cool white top light · Starting size: 10 × 16 inches, ₹2,500 (includes ₹100 top-light fixture) + ₹150 delivery · Custom sizes · English, Hindi and Marathi · Hanging mount · 3–5 working days from confirmation. Power cable attached. Includes cool white top light. Marked leaf and yellow script are excluded.",
     "lighting": "With LED",
     "lightingLocked": true,
     "isNew": true,
@@ -1940,7 +1943,8 @@
       "Hindi",
       "Marathi"
     ],
-    "powerCableAttached": true
+    "powerCableAttached": true,
+    "priceNote": "+₹100 top-light fixture"
   },
   {
     "id": "N87",
@@ -2175,7 +2179,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/durga-maa-white-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N01",
@@ -2215,7 +2221,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/ganesh-flute-tile-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N03",
@@ -2301,7 +2309,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/swarajya-fort-heritage-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N07",
@@ -2341,7 +2351,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/buddha-lattice-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N10",
@@ -2361,7 +2373,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/location-pin-capsule-led/",
-    "shape": "Capsule"
+    "shape": "Capsule",
+    "exampleWidth": 8,
+    "exampleHeight": 12
   },
   {
     "id": "N12",
@@ -2381,7 +2395,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/black-ripple-oval-led/",
-    "shape": "Oval"
+    "shape": "Oval",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N13",
@@ -2441,7 +2457,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/swami-samarth-gold-heritage-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N17",
@@ -2461,7 +2479,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/tree-of-life-butterfly-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N19",
@@ -2481,7 +2501,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/gold-ripple-crest-led/",
-    "shape": "Custom Shape"
+    "shape": "Custom Shape",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N20",
@@ -2501,7 +2523,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/peacock-crest-tile-capsule-led/",
-    "shape": "Capsule"
+    "shape": "Capsule",
+    "exampleWidth": 8,
+    "exampleHeight": 12
   },
   {
     "id": "N21",
@@ -2521,7 +2545,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/ganesh-classic-rectangle-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N23",
@@ -2581,7 +2607,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/sculpted-tile-gold-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N26",
@@ -2601,7 +2629,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/rose-gold-feather-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N27",
@@ -2661,7 +2691,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/ganesh-leaf-mosaic-oval/",
-    "shape": "Oval"
+    "shape": "Oval",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N30",
@@ -2681,7 +2713,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/ivory-ripple-crest/",
-    "shape": "Custom Shape"
+    "shape": "Custom Shape",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N31",
@@ -2701,7 +2735,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/ganesh-ivory-linear-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N32",
@@ -2741,7 +2777,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/ganesh-flute-glass-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N34",
@@ -2787,7 +2825,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/towing-truck-glass-sign-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N36",
@@ -2807,7 +2847,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/floral-capsule-glass-led/",
-    "shape": "Capsule"
+    "shape": "Capsule",
+    "exampleWidth": 8,
+    "exampleHeight": 12
   },
   {
     "id": "N37",
@@ -2847,7 +2889,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/classic-black-border-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N39",
@@ -2867,7 +2911,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/lattice-lantern-glass-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N40",
@@ -2894,7 +2940,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/floral-scroll-glass-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N41",
@@ -2914,7 +2962,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/heritage-gold-border-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N42",
@@ -2994,7 +3044,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/madinah-glass-desk-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N47",
@@ -3014,7 +3066,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/sacred-dome-black-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N48",
@@ -3114,7 +3168,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/ganesh-gold-corner-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N54",
@@ -3134,7 +3190,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/ganesh-mantra-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N55",
@@ -3154,7 +3212,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/floral-black-border-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N56",
@@ -3174,7 +3234,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/gold-flourish-glass-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N57",
@@ -3234,7 +3296,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/ganesh-gold-corner-glass-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N60",
@@ -3254,7 +3318,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/floral-capsule-glass-desk/",
-    "shape": "Capsule"
+    "shape": "Capsule",
+    "exampleWidth": 8,
+    "exampleHeight": 12
   },
   {
     "id": "N61",
@@ -3314,7 +3380,9 @@
     "lighting": "With LED",
     "isNew": true,
     "productUrl": "/products/shiv-woodgrain-acrylic-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N65",
@@ -3334,7 +3402,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/black-silver-classic-acrylic/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N66",
@@ -3354,7 +3424,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/golden-calligraphy-acrylic-panel/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N67",
@@ -3374,7 +3446,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/classic-laurel-acrylic-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N68",
@@ -3394,7 +3468,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/copper-lattice-lantern-acrylic-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N69",
@@ -3434,7 +3510,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/rose-gold-marble-acrylic-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N73",
@@ -3474,7 +3552,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/swarajya-fort-acrylic-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N75",
@@ -3494,7 +3574,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/ganesh-ornate-gold-acrylic-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N76",
@@ -3514,7 +3596,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/butterfly-floral-acrylic-oval/",
-    "shape": "Oval"
+    "shape": "Oval",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N77",
@@ -3534,7 +3618,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/shiv-woodgrain-acrylic-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "N78",
@@ -3554,7 +3640,9 @@
     "lighting": "Without LED",
     "isNew": true,
     "productUrl": "/products/peacock-marble-acrylic-panel/",
-    "shape": "Custom Shape"
+    "shape": "Custom Shape",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "D03",
@@ -3572,7 +3660,8 @@
     "pricePerSqIn": 12,
     "productionNotes": "White acrylic plate with golden acrylic letters",
     "productUrl": "/products/gold-swirl-acrylic-circle/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "Without LED"
   },
   {
     "id": "D04",
@@ -3590,7 +3679,8 @@
     "pricePerSqIn": 12,
     "productionNotes": "White glass plate with golden acrylic letters",
     "productUrl": "/products/beauty-monogram-glass-circle/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "Without LED"
   },
   {
     "id": "D05",
@@ -3608,7 +3698,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "acrylic letters and golden diamond backdrop with LED",
     "productUrl": "/products/ganesh-ivory-glass-circle-led/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "With LED"
   },
   {
     "id": "D06",
@@ -3626,7 +3717,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "Golden diamond backdrop with LED",
     "productUrl": "/products/ganesh-black-glass-frame-led/",
-    "shape": "Square"
+    "shape": "Square",
+    "lighting": "With LED"
   },
   {
     "id": "D07",
@@ -3644,7 +3736,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "acrylic letters with LED",
     "productUrl": "/products/geometric-gold-glass-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "D09",
@@ -3662,7 +3757,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with frosted letter with warm-yellow LED",
     "productUrl": "/products/islamic-calligraphy-black-glass-frame-led/",
-    "shape": "Square"
+    "shape": "Square",
+    "lighting": "With LED"
   },
   {
     "id": "D10",
@@ -3680,7 +3776,10 @@
     "pricePerSqIn": 12,
     "productionNotes": "Black acrylic plate with golden acrylic letters",
     "productUrl": "/products/islamic-gold-crest-acrylic-frame/",
-    "shape": "Custom Shape"
+    "shape": "Custom Shape",
+    "lighting": "Without LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "D11",
@@ -3698,7 +3797,8 @@
     "pricePerSqIn": 12,
     "productionNotes": "Black acrylic plate with golden acrylic letters",
     "productUrl": "/products/flute-gold-rim-acrylic-circle/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "Without LED"
   },
   {
     "id": "D12",
@@ -3716,7 +3816,10 @@
     "pricePerSqIn": 16,
     "productionNotes": "Laser engraved design on clear acrylic border with a textured white charcoal wooden plate and acrylic letters without LED",
     "productUrl": "/products/mashallah-white-lace-mandala/",
-    "shape": "Custom Shape"
+    "shape": "Custom Shape",
+    "lighting": "Without LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "D15",
@@ -3734,7 +3837,10 @@
     "pricePerSqIn": 12,
     "productionNotes": "White glass plate with golden and black acrylic letters",
     "productUrl": "/products/swarajya-black-fort-glass-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "Without LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "D16",
@@ -3752,7 +3858,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "White glass with golden letter and LED",
     "productUrl": "/products/islamic-calligraphy-glass-desk-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "D17",
@@ -3770,7 +3879,10 @@
     "pricePerSqIn": 18,
     "productionNotes": "White charcoal plate with golden raised acrylic letters and LED",
     "productUrl": "/products/welcome-home-charcoal-oval-led/",
-    "shape": "Oval"
+    "shape": "Oval",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "D18",
@@ -3798,7 +3910,8 @@
     "pricePerSqIn": 12,
     "productionNotes": "Black acrylic plate with golden acrylic letters",
     "productUrl": "/products/classic-salon-monogram-acrylic-circle/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "Without LED"
   },
   {
     "id": "D21",
@@ -3816,7 +3929,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with frosted letter with diamond backdrop and warm-yellow LED",
     "productUrl": "/products/sacred-dome-glass-plaque-led/",
-    "shape": "Square"
+    "shape": "Square",
+    "lighting": "With LED"
   },
   {
     "id": "D23",
@@ -3834,7 +3948,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "White glass with golden letter and LED",
     "productUrl": "/products/ivory-gold-corner-glass-led/",
-    "shape": "Square"
+    "shape": "Square",
+    "lighting": "With LED"
   },
   {
     "id": "D24",
@@ -3857,7 +3972,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with golden acrylic letter and warm-yellow LED",
     "productUrl": "/products/islamic-calligraphy-glass-circle-led/",
-    "shape": "Square"
+    "shape": "Square",
+    "lighting": "With LED"
   },
   {
     "id": "D25",
@@ -3875,7 +3991,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with golden acrylic letter and warm-yellow LED",
     "productUrl": "/products/salon-silhouette-glass-sign-led/",
-    "shape": "Square"
+    "shape": "Square",
+    "lighting": "With LED"
   },
   {
     "id": "D26",
@@ -3893,7 +4010,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with frosted letter and warm-yellow LED",
     "productUrl": "/products/buddha-black-glass-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "D27",
@@ -3911,7 +4031,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "White acrylic plate with golden letter and warm-yellow LED",
     "productUrl": "/products/floral-planter-acrylic-circle-led/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "With LED"
   },
   {
     "id": "D28",
@@ -3929,7 +4050,8 @@
     "pricePerSqIn": 18,
     "productionNotes": "Laser engraved design on clear acrylic border with a textured white charcoal wooden plate and acrylic letters with LED",
     "productUrl": "/products/birthday-cake-lace-halo-led/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "With LED"
   },
   {
     "id": "D29",
@@ -3952,7 +4074,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "White acrylic plate with black letter and warm-yellow LED",
     "productUrl": "/products/beauty-monogram-acrylic-circle-led/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "With LED"
   },
   {
     "id": "D30",
@@ -3970,7 +4093,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black acrylic plate with frosted letters and warm-yellow LED",
     "productUrl": "/products/gold-stripe-split-acrylic-circle-led/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "With LED"
   },
   {
     "id": "D31",
@@ -3988,7 +4112,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "White acrylic plate with golden letter and warm-yellow LED",
     "productUrl": "/products/floral-flute-acrylic-circle-led/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "With LED"
   },
   {
     "id": "P04",
@@ -4006,7 +4131,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with the frosted letters with warm-yellow LED",
     "productUrl": "/products/golden-sacred-dome-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P05",
@@ -4024,7 +4152,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "White glass with golden acrylic letter and LED",
     "productUrl": "/products/allah-calligraphy-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P08",
@@ -4042,7 +4173,10 @@
     "pricePerSqIn": 12,
     "productionNotes": "Navy Blue acrylic plate with golden letters",
     "productUrl": "/products/mashallah-navy-gold-corner-acrylic/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "Without LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P09",
@@ -4060,7 +4194,8 @@
     "pricePerSqIn": 12,
     "productionNotes": "White acrylic plate with golden and black letters",
     "productUrl": "/products/gold-floral-acrylic-circle/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "Without LED"
   },
   {
     "id": "P11",
@@ -4078,7 +4213,8 @@
     "pricePerSqIn": 12,
     "productionNotes": "Black acrylic plate with golden letters",
     "productUrl": "/products/beauty-silhouette-acrylic-circle/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "Without LED"
   },
   {
     "id": "P13",
@@ -4096,7 +4232,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with frosted letters diamond backdrop and LED",
     "productUrl": "/products/krishna-peacock-black-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P14",
@@ -4114,7 +4253,8 @@
     "pricePerSqIn": 12,
     "productionNotes": "Black acrylic plate with golden letters",
     "productUrl": "/products/police-emblem-laurel-acrylic-circle/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "Without LED"
   },
   {
     "id": "P18",
@@ -4132,7 +4272,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "White glass with golden letter and LED",
     "productUrl": "/products/mashallah-ivory-glass-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P21",
@@ -4150,7 +4293,10 @@
     "pricePerSqIn": 12,
     "productionNotes": "White acrylic plate with golden letters",
     "productUrl": "/products/blessed-cross-acrylic-oval/",
-    "shape": "Oval"
+    "shape": "Oval",
+    "lighting": "Without LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P24",
@@ -4174,7 +4320,8 @@
       "16x16",
       "18x18"
     ],
-    "minDimension": 12.25
+    "minDimension": 12.25,
+    "lighting": "With LED"
   },
   {
     "id": "P26",
@@ -4192,7 +4339,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with golden diamond background and LED",
     "productUrl": "/products/islamic-black-gold-border-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P27",
@@ -4210,7 +4360,10 @@
     "pricePerSqIn": 16,
     "productionNotes": "Laser engraved design on clear acrylic border with a textured charcoal wooden plate and acrylic letters without LED",
     "productUrl": "/products/sacred-emblem-charcoal-capsule/",
-    "shape": "Capsule"
+    "shape": "Capsule",
+    "lighting": "Without LED",
+    "exampleWidth": 8,
+    "exampleHeight": 12
   },
   {
     "id": "P30",
@@ -4228,7 +4381,10 @@
     "pricePerSqIn": 18,
     "productionNotes": "Laser engraved design on clear acrylic border with a textured charcoal wooden plate and acrylic letters with LED",
     "productUrl": "/products/geometric-feather-charcoal-frame-led/",
-    "shape": "Custom Shape"
+    "shape": "Custom Shape",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P32",
@@ -4246,7 +4402,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with diamond backdrop and warm-yellow LED",
     "productUrl": "/products/gold-flourish-black-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P33",
@@ -4264,7 +4423,10 @@
     "pricePerSqIn": 12,
     "productionNotes": "White glass with golden acrylic letters",
     "productUrl": "/products/mashallah-white-gold-corner-glass/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "Without LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P34",
@@ -4282,7 +4444,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "White glass with acrylic border and letters with LED",
     "productUrl": "/products/gold-lattice-glass-frame-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P36",
@@ -4300,7 +4465,8 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with diamond backdrop and warm-yellow LED",
     "productUrl": "/products/beauty-profile-black-glass-circle-led/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "With LED"
   },
   {
     "id": "P37",
@@ -4318,7 +4484,10 @@
     "pricePerSqIn": 15,
     "productionNotes": "Black glass with diamond backdrop and warm-yellow LED",
     "productUrl": "/products/mashallah-black-gold-calligraphy-glass-led/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "With LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P38",
@@ -4336,7 +4505,10 @@
     "pricePerSqIn": 12,
     "productionNotes": "White acrylic plate with golden letters",
     "productUrl": "/products/floral-lattice-acrylic-frame/",
-    "shape": "Rectangle"
+    "shape": "Rectangle",
+    "lighting": "Without LED",
+    "exampleWidth": 12,
+    "exampleHeight": 8
   },
   {
     "id": "P39",
@@ -4354,6 +4526,7 @@
     "pricePerSqIn": 15,
     "productionNotes": "White glass with golden letter and LED",
     "productUrl": "/products/signature-monogram-glass-circle-led/",
-    "shape": "Round"
+    "shape": "Round",
+    "lighting": "With LED"
   }
 ]
