@@ -15,6 +15,8 @@ function applyFilters() {
   }
   count.textContent = visible ? visible + ' of ' + designs.length + ' designs' : 'No matching designs. Try a different search.';
 }
+const chosenShape = new URLSearchParams(location.search).get('shape');
+if (chosenShape && [...filter.options].some(option => option.value === chosenShape)) filter.value = chosenShape;
 search.addEventListener('input', applyFilters);
 filter.addEventListener('change', applyFilters);
 applyFilters();

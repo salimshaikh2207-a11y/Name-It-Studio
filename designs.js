@@ -9,18 +9,19 @@
  async function build(){
    const data=await loaded;collections=new Set(data.map(d=>d.collection));const grid=document.querySelector('.design-grid');if(!grid)return;
    grid.innerHTML=data.map(cardMarkup).join('');
-   cards=[...grid.querySelectorAll('.design-card')];cards.forEach((c,i)=>{const d=data[i];c.dataset.designSearch=(d.name+' '+d.description+' '+(d.productionNotes||'')).toLowerCase();c.dataset.designCategory=d.category;c.dataset.designShape=d.shape||'Custom Shape';c.dataset.designCollection=d.collection||'';c.dataset.designNew=String(!!d.isNew);c.dataset.designLighting=d.pricePerSqInWithoutLED?d.lightingOptions.join('|'):(d.lighting||'');c.dataset.price=window.nisCatalogue.size(d).price;bindCard(c);});
+   cards=[...grid.querySelectorAll('.design-card')];cards.forEach((c,i)=>{const d=data[i];c.dataset.designSearch=(d.name+' '+d.description+' '+(d.productionNotes||'')).toLowerCase();c.dataset.designCategory=d.category;c.dataset.designShape=d.shape||'Custom Shape';c.dataset.designCollection=d.collection||'';c.dataset.designNew=String(!!d.isNew);c.dataset.designLighting=d.pricePerSqInWithoutLED?d.lightingOptions.join('|'):(d.lighting||'');c.dataset.price=window.nisCatalogue.fromPrice(d);c.dataset.studioTier=window.nisCatalogue.tier(d).toLowerCase();c.dataset.studioEdit=String(window.nisCatalogue.studioEdit.includes(d.id));bindCard(c);});
    $('design-count').textContent=data.length+' designs · '+data.reduce((n,d)=>n+(d.images?.length||0),0)+' images';
    const params=new URLSearchParams(location.search),requested=params.get('material');
    if(requested&&['Acrylic','Glass','Engraved Mandala'].includes(requested))$('design-category').value=requested;
    const shape=params.get('shape');if(shape&&[...$('design-shape').options].some(o=>o.value===shape))$('design-shape').value=shape;
-   $('design-search').value=params.get('q')||'';filter();linked();
+   $('design-search').value=params.get('q')||'';if(['essential','signature','statement'].includes(params.get('tier')))$('filter-tier').value=params.get('tier');if(params.get('edit')==='studio')$('filter-edit').value='studio';filter();linked();
  }
  function filter(reset=true){
    if(reset)visibleLimit=24;
    const q=$('design-search').value.toLowerCase().trim(),cat=$('design-category').value,shape=$('design-shape').value;
-   const params=new URLSearchParams(location.search),collection=params.get('category'),light=$('filter-lighting').value,budget=Number($('filter-budget').value),sort=$('filter-sort').value;
-   const matching=cards.filter(c=>(!q||c.dataset.designSearch.includes(q))&&(!cat||c.dataset.designCategory===cat)&&(!shape||c.dataset.designShape===shape)&&(!collections.has(collection)||c.dataset.designCollection===collection)&&(params.get('new')!=='1'||c.dataset.designNew==='true')&&(!light||c.dataset.designLighting.split('|').includes(light))&&(!budget||Number(c.dataset.price)<=budget));
+   const params=new URLSearchParams(location.search),collection=params.get('category'),light=$('filter-lighting').value,budget=Number($('filter-budget').value),sort=$('filter-sort').value,tier=$('filter-tier').value,edit=$('filter-edit').value;
+   const matching=cards.filter(c=>(!q||c.dataset.designSearch.includes(q))&&(!cat||c.dataset.designCategory===cat)&&(!shape||c.dataset.designShape===shape)&&(!collections.has(collection)||c.dataset.designCollection===collection)&&(params.get('new')!=='1'||c.dataset.designNew==='true')&&(!light||c.dataset.designLighting.split('|').includes(light))&&(!budget||Number(c.dataset.price)<=budget)&&(!tier||c.dataset.studioTier===tier)&&(!edit||c.dataset.studioEdit==='true'));
+   if(edit==='studio'&&sort==='newest')matching.sort((a,b)=>window.nisCatalogue.studioEdit.indexOf(a.dataset.currentDesign)-window.nisCatalogue.studioEdit.indexOf(b.dataset.currentDesign));
    if(sort==='price-up')matching.sort((a,b)=>Number(a.dataset.price)-Number(b.dataset.price));
    if(sort==='price-down')matching.sort((a,b)=>Number(b.dataset.price)-Number(a.dataset.price));
    cards.forEach(c=>c.hidden=true);
@@ -28,7 +29,7 @@
    $('design-count').textContent=Math.min(visibleLimit,matching.length)+' of '+matching.length+' designs shown';
    $('design-empty').hidden=matching.length>0;$('design-more').hidden=matching.length<=visibleLimit;
  }
- ['design-search','design-category','design-shape','filter-lighting','filter-budget','filter-sort'].forEach(id=>$(id).addEventListener('input',()=>filter()));
+ ['design-search','design-category','design-shape','filter-lighting','filter-budget','filter-sort','filter-tier','filter-edit'].forEach(id=>$(id).addEventListener('input',()=>filter()));
  $('design-more').onclick=()=>{visibleLimit+=24;filter(false);};
  let lastEstimateKey='';
  function estimate(track=false){
