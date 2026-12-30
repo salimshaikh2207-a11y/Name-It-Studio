@@ -36,12 +36,11 @@ for p in items:
         share = base+cover
     tags = e(p['shape']+' · '+p['lighting'])
     price = e(p.get('price') or 'Request a quotation')
-    ref_note = '<p class="reference-label">AI-retouched design reference · Final finish subject to approval</p>' if p.get('retouchedReference') else '<p class="reference-label">AI-generated design preview · Final finish subject to approval</p>' if p.get('generatedPreview') else ('<p class="reference-label">Design reference · Final finish subject to approval</p>' if p.get('reference') else '')
-    quote_note = 'Indicative price only. Confirm final price, dimensions and features before ordering. ' if p.get('referencePrice') else ''
+    quote_note = 'Final price depends on size and selected features. ' if p.get('referencePrice') else ''
     sizes = p['sizes'] + (['Custom size'] if p['custom'] else [])
     summary = e(' / '.join(sizes))
     cards.append(f"""<article data-shape="{e(p['shape'])}" data-search="{e(p['name']+' '+p['shape']+' '+' '.join(p.get('features',[])))}"><a href="{url}"><img class="mirror-photo" loading="lazy" src="{cover}" alt="{alt}">
-    {ref_note}<p class="eyebrow">{tags}</p><h3>{name}</h3><p>{summary}</p><strong>{price}</strong>
+    <p class="eyebrow">{tags}</p><h3>{name}</h3><p>{summary}</p><strong>{price}</strong>
     <span>View design →</span></a></article>""")
     metadata = f"""<title>{name} | Name It Studio</title>
     <meta name="description" content="{desc} Supply only. Installation not provided.">
@@ -58,7 +57,7 @@ for p in items:
     enquiry = quote(f"Hello Name It Studio, please quote for {p['name']}.\n{base}{url}",safe='')
     details = f"""<div class="mirror-gallery">
     <a id="full" href="{cover}"><img class="mirror-photo" src="{cover}" alt="{alt}"></a>
-    <p id="caption" aria-live="polite">{alt}</p>{ref_note}<div class="mirror-thumbs">{thumbs}</div></div>
+    <p id="caption" aria-live="polite">{alt}</p><div class="mirror-thumbs">{thumbs}</div></div>
     <div class="product-copy"><p class="eyebrow">{tags}</p><h1>{name}</h1><p class="lead">{desc}</p>
     <div class="product-price"><strong>{price}</strong>{quote_note}Supply only · Installation not provided</div>
     <div class="mirror-options"><label>Size <select>{choices}</select></label>{options}</div>
