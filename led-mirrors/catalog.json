@@ -42,7 +42,10 @@
         "Size guide for the 18 × 24 inch model"
       ]
     ],
-    "generatedPreview": true
+    "generatedPreview": true,
+    "price": "Indicative ₹1,200 / sq ft",
+    "referencePrice": 1200,
+    "pricingType": "sqft"
   },
   {
     "slug": "anti-fog-led-wash-basin-mirror-with-defogger-premium-illuminated-bathroom-mirror",
