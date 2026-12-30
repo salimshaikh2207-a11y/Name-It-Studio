@@ -36,7 +36,7 @@ for p in items:
         share = base+cover
     tags = e(p['shape']+' · '+p['lighting'])
     price = e(p.get('price') or 'Request a quotation')
-    ref_note = '<p class="reference-label">AI-generated design preview · Final finish subject to approval</p>' if p.get('generatedPreview') else ('<p class="reference-label">Design reference · Final finish subject to approval</p>' if p.get('reference') else '')
+    ref_note = '<p class="reference-label">AI-retouched design reference · Final finish subject to approval</p>' if p.get('retouchedReference') else '<p class="reference-label">AI-generated design preview · Final finish subject to approval</p>' if p.get('generatedPreview') else ('<p class="reference-label">Design reference · Final finish subject to approval</p>' if p.get('reference') else '')
     quote_note = 'Indicative price only. Confirm final price, dimensions and features before ordering. ' if p.get('referencePrice') else ''
     sizes = p['sizes'] + (['Custom size'] if p['custom'] else [])
     summary = e(' / '.join(sizes))
@@ -80,3 +80,4 @@ for dest, html in pages.items():
     dest.parent.mkdir(parents=True,exist_ok=True)
     dest.write_text(html,encoding='utf8')
 print(f'Built {len(cards)} mirrors')
+
