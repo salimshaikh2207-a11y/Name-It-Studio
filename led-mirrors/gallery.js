@@ -27,8 +27,17 @@ function updateQuote() {
   quote.href = original + encodeURIComponent('\nSize: ' + size +
     (priced && price ? '\nBase price: ' + price : '') +
     (extras.length ? '\nExtras: ' + extras.join(', ') : '') + '\nDelivery area: ');
+  const dockQuote = document.querySelector('.mobile-quick-nav .quick-whatsapp');
+  if (dockQuote) dockQuote.href = quote.href;
 }
-options.addEventListener('change', updateQuote);
+options.addEventListener('change', event => {
+  updateQuote();
+  if (event.target.tagName === 'SELECT' && typeof gtag === 'function') {
+    gtag('event', 'mirror_size_select', {product_id: location.pathname.split('/')[2], size: event.target.value});
+  }
+});
+document.addEventListener('DOMContentLoaded', updateQuote);
+if (typeof gtag === 'function') gtag('event', 'mirror_view', {product_id: location.pathname.split('/')[2]});
 window.addEventListener('pageshow', updateQuote);
 updateQuote();
 

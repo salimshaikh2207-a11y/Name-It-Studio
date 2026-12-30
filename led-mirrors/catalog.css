@@ -36,3 +36,31 @@
 .reference-label {font-size:11px;color:#665638;background:#f5f0e5;padding:7px 9px;margin-top:6px;border-radius:4px}
 .design-grid h3 {font-size:clamp(18px,2vw,23px);line-height:1.35;overflow-wrap:anywhere}
 .product-copy h1 {font-size:clamp(30px,3.4vw,46px);overflow-wrap:anywhere}
+
+.catalog-controls {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.catalog-controls label {min-width:0}
+.mirror-filter-status {display:flex;align-items:center;justify-content:space-between;gap:12px;grid-column:1/-1}
+.mirror-reset {border:1px solid #b6b8ac;background:white;color:#263629;padding:10px 14px;border-radius:5px;cursor:pointer}
+.mirror-more {display:block;margin:28px auto 0;cursor:pointer}
+.mirror-more[hidden] {display:none!important}
+.mirror-options select {display:block;width:100%;max-width:100%;margin:6px 0}
+#mirror-options,#designs {scroll-margin-top:90px}
+.mirror-related {padding:24px 0 55px;border-top:1px solid #ddd9cd}
+.mirror-related h2 {font-size:30px;margin-bottom:20px}
+.mirror-related-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:22px}
+.mirror-related-grid a {display:flex;flex-direction:column;gap:7px;text-decoration:none;color:#263629;overflow-wrap:anywhere}
+.mirror-related-grid span {font-size:14px;color:#286246}
+@media(max-width:760px){
+ .catalog-controls {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .catalog-controls label:first-child {grid-column:1/-1}
+ .mirror-related-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+}
+@media(max-width:600px){
+ .nis-luxe .shop-header nav.nis-nav {display:none}
+ .nis-luxe .shop-header.nav-open nav.nis-nav {display:grid!important}
+ .selection .design-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .selection .design-grid h3 {font-size:16px}
+ .selection .design-grid p {font-size:11px;overflow-wrap:anywhere}
+ .selection .design-grid strong {font-size:13px;overflow-wrap:anywhere}
+ .selection .design-grid span {font-size:12px}
+}

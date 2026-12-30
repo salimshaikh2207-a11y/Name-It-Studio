@@ -86,7 +86,9 @@ for p in items:
     quote_note = 'Base price; delivery and optional features quoted separately. ' if amount is not None else 'Share your size and requirements for a quotation. '
     rate_note = (f'<span class="mirror-rate" id="mirror-rate">Rate: {rupees(p["referencePrice"])} / sq ft</span>' if p.get('pricingType') == 'sqft' and p.get('referencePrice') else '')
     selected_size = size + (' (example)' if example else '')
-    cards.append(f"""<article data-shape="{e(p['shape'])}" data-search="{e(p['name']+' '+p['shape']+' '+' '.join(p.get('features',[])))}"><a href="{url}"><img class="mirror-photo" loading="lazy" src="{cover}" alt="{alt}">
+    light_type = 'clock' if p['lighting']=='Decorative clock' else ('unlit' if p['lighting']=='Without LED' else 'led')
+    card_amount = amount if amount is not None else ''
+    cards.append(f"""<article data-light="{light_type}" data-price="{card_amount}" data-shape="{e(p['shape'])}" data-search="{e(p['name']+' '+p['shape']+' '+' '.join(p.get('features',[])))}"><a href="{url}"><img class="mirror-photo" loading="lazy" decoding="async" width="600" height="600" src="{cover}" alt="{alt}">
     <p class="eyebrow">{tags}</p><h3>{name}</h3><p>{summary}</p><strong>{e(card_price)}</strong>
     <span>View design →</span></a></article>""")
     metadata = f"""<title>{name} | Name It Studio</title>
@@ -94,6 +96,12 @@ for p in items:
     <link rel="canonical" href="{base}{url}"><meta property="og:url" content="{base}{url}">
     <meta property="og:title" content="{name}"><meta property="og:description" content="{desc}">
     <meta property="og:image" content="{base}{cover}">"""
+    breadcrumb = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":base+"/"},{"@type":"ListItem","position":2,"name":"LED Mirrors","item":base+"/led-mirrors/"},{"@type":"ListItem","position":3,"name":p['name'],"item":base+url}]}
+    schema = {"@context":"https://schema.org","@type":"Product","name":p['name'],"description":p['description'],"image":[base+src for src,_ in photos],"brand":{"@type":"Brand","name":"Name It Studio"},"url":base+url}
+    if amount is not None and not example:
+        schema["offers"]={"@type":"Offer","priceCurrency":"INR","price":amount,"url":base+url}
+    for block in [breadcrumb,schema]:
+        metadata += '<script type="application/ld+json">'+json.dumps(block,ensure_ascii=False).replace('<','\u003c')+'</script>'
     thumbs = ''.join(f'<a href="{src}" aria-current="{str(i==0).lower()}"><img src="{src}" alt="{caption}"></a>'
                      for i,(src,caption) in enumerate(photos))
     if len(photos) == 1:
@@ -111,13 +119,32 @@ for p in items:
     <p id="caption" aria-live="polite">{alt}</p><div class="mirror-thumbs">{thumbs}</div></div>
     <div class="product-copy"><p class="eyebrow">{tags}</p><h1>{name}</h1><p class="lead">{desc}</p>
     <div class="product-price"><strong id="mirror-price" aria-live="polite">{e(price)}</strong><span id="mirror-priced-size">{e(selected_size)}</span>{rate_note}<span id="mirror-price-note">{e(quote_note)}</span><span>Supply only · Installation not provided</span></div>
-    <div class="mirror-options"><label>Size <select>{choices}</select></label>{options}</div>
-    <a class="quote-button" href="https://wa.me/919082405720?text={enquiry}" target="_blank" rel="noopener noreferrer">Request a quote on WhatsApp →</a>
+    <div id="mirror-options" class="mirror-options"><label>Size <select>{choices}</select></label>{options}</div>
+    <a class="quote-button" data-mirror-quote="1" href="https://wa.me/919082405720?text={enquiry}" target="_blank" rel="noopener noreferrer">Request a quote on WhatsApp →</a>
     <h2>Product details</h2><ul>{specs}</ul>"""
-    pages[path] = product.substitute(name=name,metadata=metadata,details=details)
+    similar = [q for q in items if q['slug']!=slug and q['shape']==p['shape'] and q['lighting']==p['lighting']][:3]
+    if len(similar)<3:
+        similar += [q for q in items if q['slug']!=slug and q not in similar and q['shape']==p['shape']][:3-len(similar)]
+    if len(similar)<3:
+        similar += [q for q in items if q["slug"]!=slug and q not in similar and q["lighting"]==p["lighting"]][:3-len(similar)]
+    if len(similar)<3:
+        similar += [q for q in items if q["slug"]!=slug and q not in similar][:3-len(similar)]
+    related_cards=[]
+    for q in similar:
+        q_url='/led-mirrors/'+q['slug']+'/'
+        q_file,q_alt=q['images'][0]
+        q_src='/led-mirrors/reference-images/'+q_file.rsplit('/',1)[-1] if q_file.startswith('../reference-images/') else q_url+q_file
+        q_entries,q_example=pricing(q)
+        q_amount=q_entries[0][1]
+        q_price=('Example: ' if q_example else 'From ' if q['custom'] else '')+rupees(q_amount) if q_amount is not None else 'Request a quote'
+        related_cards.append(f'<a href="{e(q_url)}"><img class="mirror-photo" src="{e(q_src)}" alt="{e(q_alt)}" width="600" height="600" loading="lazy" decoding="async"><strong>{e(q["name"])}</strong><span>{e(q_price)}</span></a>')
+    related='<section class="mirror-related"><h2>Explore similar designs</h2><div class="mirror-related-grid">' + ''.join(related_cards)+'</div><a href="/led-mirrors/#designs">Browse all mirrors →</a></section>' if related_cards else ''
+    pages[path] = product.substitute(name=name,metadata=metadata,details=details,related=related)
     loc = f'<loc>{base}{url}</loc>'
     if loc not in sitemap:
         sitemap = sitemap.replace('</urlset>',f'  <url>{loc}</url>\n</urlset>')
+    image_tags=''.join(f'<image:image><image:loc>{e(base+src)}</image:loc></image:image>' for src,_ in photos)
+    sitemap=re.sub(r'(<url>\s*'+re.escape(loc)+r')(?:[\s\S]*?)(</url>)',lambda m:m.group(1)+image_tags+m.group(2),sitemap,count=1)
 active = {f'{base}/led-mirrors/{p["slug"]}/' for p in items}
 sitemap = re.sub(r'\s*<url>\s*<loc>https://nameitstudio\.in/led-mirrors/[^/<]+/</loc>[\s\S]*?</url>', lambda m: m.group(0) if re.search(r'<loc>([^<]+)</loc>',m.group(0)).group(1) in active else '', sitemap)
 if (folder/'collection-hero-v2.webp').is_file():
