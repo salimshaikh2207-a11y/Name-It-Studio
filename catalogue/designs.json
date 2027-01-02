@@ -1,5 +1,61 @@
 [
   {
+    "id": "N132",
+    "name": "Jain Ashtamangala Navkar White Glass Nameplate",
+    "category": "Glass",
+    "collection": "Devotional décor",
+    "description": "A personalised white glass nameplate featuring raised golden acrylic family lettering, a Jain Tirthankara and Navkar Mantra plaque, a lotus divider, and eight traditional Ashtamangala motifs. Available with warm white LED or without lighting.",
+    "images": [
+      {
+        "src": "/assets/product-galleries/n132/led-on.webp",
+        "width": 887,
+        "height": 887,
+        "alt": "Jain Ashtamangala Navkar White Glass Nameplate · Warm white LED on · Illustrative retouched preview"
+      },
+      {
+        "src": "/assets/product-galleries/n132/led-off.webp",
+        "width": 887,
+        "height": 887,
+        "alt": "Jain Ashtamangala Navkar White Glass Nameplate · Without LED · Illustrative retouched preview"
+      },
+      {
+        "src": "/assets/product-galleries/n132/workshop-led-on.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": "Jain Ashtamangala Navkar White Glass Nameplate · Original manufactured nameplate · LED on"
+      },
+      {
+        "src": "/assets/product-galleries/n132/workshop-led-off.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": "Jain Ashtamangala Navkar White Glass Nameplate · Original manufactured nameplate · LED off"
+      }
+    ],
+    "pricePerSqIn": 15,
+    "pricePerSqInWithoutLED": 12,
+    "priceExtra": 0,
+    "productionNotes": "White glass · Raised golden acrylic letters and motifs · Jain Navkar Mantra and Ashtamangala · Optional warm white LED",
+    "lighting": "With LED",
+    "lightingOptions": [
+      "With LED",
+      "Without LED"
+    ],
+    "isNew": true,
+    "productUrl": "/products/jain-ashtamangala-navkar-white-glass-nameplate/",
+    "shape": "Rectangle",
+    "sizeOptions": [
+      "15x9"
+    ],
+    "standardWidth": 15,
+    "standardHeight": 9,
+    "standardPrice": 2025,
+    "shippingCharge": 150,
+    "customSizesAvailable": true,
+    "leadTime": "3–5 working days",
+    "imageSetType": "illustrative-preview",
+    "lightingLocked": false
+  },
+  {
     "id": "N131",
     "name": "Ganesha Floral Arch Charcoal LED Nameplate",
     "category": "Engraved Mandala",
